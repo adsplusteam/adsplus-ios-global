@@ -1,10 +1,10 @@
 {
   "pod_name": "AdsPlus-Global",
   "variant": "global",
-  "version": "4.3.8",
-  "source_git_commit": "13d9c0031fd90b63e42c82bcb17127486986ceaa",
+  "version": "4.3.9",
+  "source_git_commit": "243a7b1497e1276429378f48a44d7dc365abdecf",
   "source_git_branch": "V4.4",
-  "artifact_sha256": "a75e5ddc1544d5eb6e5634e197e7883853ee0be252aee9723599e7448697f4d7",
-  "bundle_sha256": "64ed4ecddd4955653c4edb3261a1229c1ee64ecb0707554858e15ea45a8c638c",
-  "created_at": "2026-07-13T04:02:06Z"
+  "artifact_sha256": "5274907c27359a9a4b5447c87a422f79c604bd64d7cd61acaa2ddcc32b0e305a",
+  "bundle_sha256": "b4f987c5628bcbb2e134fc8e07eb62089f3ba9180d065c6830c08fad62ed501c",
+  "created_at": "2026-07-31T10:15:00Z"
 }
