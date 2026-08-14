@@ -7,5 +7,4 @@ framework module ADP {
 
 module ADP.Swift {
   header "ADP-Swift.h"
-  requires objc
 }

@@ -30,7 +30,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 //当前版本号
 
-#define ADP_SDK_VERSION  @"4.3.9"
+#define ADP_SDK_VERSION  @"4.4.0"
 
 
 //测试应用ID
