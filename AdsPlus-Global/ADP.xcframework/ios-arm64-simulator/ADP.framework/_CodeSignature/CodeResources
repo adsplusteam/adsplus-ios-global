@@ -6,7 +6,7 @@
 	<dict>
 		<key>ADPADX.bundle/Info.plist</key>
 		<data>
-		hXJRUFqahbn6JDv2wH04z7MSUjc=
+		ZECtRj5b1rh5lbKAHnxCQZcsdm0=
 		</data>
 		<key>ADPADX.bundle/adpadx_tap_hand.png</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>AdsGlobalSDK.bundle/Info.plist</key>
 		<data>
-		OvQxdgsOK5U/4zJYXTrvBbblOSQ=
+		3L77vGsKKMrW63EpT2z5tO5d/A0=
 		</data>
 		<key>AdsGlobalSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>BigoADS.bundle/Info.plist</key>
 		<data>
-		8bYO1u/pN9xs3OM8u/nu2dHe7Zw=
+		xLJro4SPzmfMnXWiS2/NnGqs9M0=
 		</data>
 		<key>BigoADS.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>BigoADSRes.bundle/Info.plist</key>
 		<data>
-		V4uAgd5f219BYaSeOBoDc3CfVaM=
+		16aYlBuvt33w5kHApotYA4GrGOw=
 		</data>
 		<key>BigoADSRes.bundle/ar.lproj/BGNativeAd.strings</key>
 		<dict>
@@ -72,6 +72,10 @@
 		<key>BigoADSRes.bundle/bigo_ad_click_guide_landscape.png</key>
 		<data>
 		CcFVmLqcX6bhtEod49jfuxJZfeI=
+		</data>
+		<key>BigoADSRes.bundle/bigo_ad_click_guide_shadow.png</key>
+		<data>
+		0XXGTiVSpz5tUORYRfs4DqYhaw0=
 		</data>
 		<key>BigoADSRes.bundle/bigo_ad_default_base_image.jpg</key>
 		<data>
@@ -334,6 +338,54 @@
 		<data>
 		CZSuGkWhQEBSPwJFf4QDCxGeh28=
 		</data>
+		<key>BigoADSRes.bundle/ic_web_back@2x.png</key>
+		<data>
+		tgnJ4Uson/3KJ5mZz7rCSORdlEY=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_back@3x.png</key>
+		<data>
+		Di9dk6vgOG0ebvA2VNwRsh4t2PI=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_copy@2x.png</key>
+		<data>
+		yJ5VThh5fH4dcNmNKroJ+pFiEq0=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_copy@3x.png</key>
+		<data>
+		L8pFx6F2y+W98w4Rfg8uIoBcJ3Y=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_forward@2x.png</key>
+		<data>
+		onm+uzJ1gUgaeRxBxAG1fFxeZII=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_forward@3x.png</key>
+		<data>
+		GYJzuDQkLyxQx/A1JPPJuJoPyGk=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_global@2x.png</key>
+		<data>
+		Hvve1H0jwXY+fLfMF3Crz6saZZo=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_global@3x.png</key>
+		<data>
+		ofwUco2t9VwIp0Y5YuIIWVaZ6QI=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_refresh@2x.png</key>
+		<data>
+		G2+ZzqJE8HE96HokPv30ycrZKkM=
+		</data>
+		<key>BigoADSRes.bundle/ic_web_refresh@3x.png</key>
+		<data>
+		nbnOSRFg44ISNNmJStLEgIxy9FI=
+		</data>
+		<key>BigoADSRes.bundle/ic_websafe@2x.png</key>
+		<data>
+		s0dyPuJYhUuSysS2U9Tcc9yxDC4=
+		</data>
+		<key>BigoADSRes.bundle/ic_websafe@3x.png</key>
+		<data>
+		I7HVbhyTupRJyYyPmUOO193WxHw=
+		</data>
 		<key>BigoADSRes.bundle/it.lproj/BGNativeAd.strings</key>
 		<dict>
 			<key>hash</key>
@@ -381,7 +433,7 @@
 		</dict>
 		<key>BigoADSRes.bundle/mraid.js</key>
 		<data>
-		mxzp7jbJlzGjSByMy4CoyTFS24k=
+		REeAO3WjFHdQ2p5H3kKBWqk44RY=
 		</data>
 		<key>BigoADSRes.bundle/ms.lproj/BGNativeAd.strings</key>
 		<dict>
@@ -401,6 +453,10 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>BigoADSRes.bundle/omsdk-v1.js</key>
+		<data>
+		e1FXpWB7HOhEv1uSiqPuk8J56AA=
+		</data>
 		<key>BigoADSRes.bundle/pa.lproj/BGNativeAd.strings</key>
 		<dict>
 			<key>hash</key>
@@ -514,7 +570,7 @@
 		</dict>
 		<key>CSJAdSDK.bundle/Info.plist</key>
 		<data>
-		A0rJZUa1ZqfPoSeNgYsMeD9acx8=
+		/srAshc/puSMS3CiZ7xAJ9XzKms=
 		</data>
 		<key>CSJAdSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -875,7 +931,7 @@
 		</data>
 		<key>CSJAdSDK.bundle/version.txt</key>
 		<data>
-		pExZKMZxv4Na/FxwpyOTWzGEj+U=
+		T2ei7wHYCtSxGrsGacH/OwOtM+o=
 		</data>
 		<key>CSJAdSDK.bundle/zh-Hans.lproj/BULanguage.strings</key>
 		<dict>
@@ -895,9 +951,17 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>FBAudienceNetwork.bundle/Info.plist</key>
+		<data>
+		1AaW9eUsyC1dSRqRToQ9bZLJBbU=
+		</data>
+		<key>FBAudienceNetwork.bundle/PrivacyInfo.xcprivacy</key>
+		<data>
+		/IoNSvpjCTLQociq6B9xAKSP5JU=
+		</data>
 		<key>GoogleMobileAdsResources.bundle/Info.plist</key>
 		<data>
-		lf7NQwgV/dJlosqsdTGFw5XR76s=
+		xWu1dZR2asBxf5jABzeYwECgRMY=
 		</data>
 		<key>GoogleMobileAdsResources.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -905,11 +969,11 @@
 		</data>
 		<key>Headers/ADP-Swift.h</key>
 		<data>
-		eNoT9zeFIB+XfjzkcNbSGG14Ka4=
+		uFQUk66YvT0/wcndBOaykPaTLx8=
 		</data>
 		<key>Headers/ADP.h</key>
 		<data>
-		/uxcm4fOlmZY3UPfBabFICgILng=
+		/TP60bPQVnZurv6IJS46yjWllNE=
 		</data>
 		<key>Headers/ADPBannerView.h</key>
 		<data>
@@ -961,7 +1025,7 @@
 		</data>
 		<key>Headers/ADPHead.h</key>
 		<data>
-		SksO4m1MsKozaeWudqNOBtpTYIY=
+		L6ppjMwOEJ+izaT2XLD6aIvhhtg=
 		</data>
 		<key>Headers/ADPHorizontalFeedCallBackProtocol.h</key>
 		<data>
@@ -993,47 +1057,127 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		SYVB/6brXGI+H3sZfheBpd3pmAE=
+		DRMkKdHftceHpraSrmKlG8u43ig=
 		</data>
 		<key>IronSourceAdQualityPrivacyInfo.bundle/Info.plist</key>
 		<data>
-		h0Cb+7sgeeZ5ulWC6Bm1r7JALcs=
+		3c9JADt1SQHaEX8HvQXAQ9/1LpE=
 		</data>
 		<key>IronSourceAdQualityPrivacyInfo.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
-		l2ZduCvSJbNtPnHg+4cAbLgDbyQ=
+		/SNjVCT8v1j4yttGDTHOYLpeoPk=
 		</data>
-		<key>MTGSDK.bundle/Info.plist</key>
+		<key>MTGResources.bundle/Info.plist</key>
 		<data>
-		Znf88HkazH2QQ9zMfFLpbtm/kJ4=
+		Vh/qPdsd8QAK2/2hChEyTnhU2f8=
 		</data>
-		<key>MTGSDK.bundle/PrivacyInfo.xcprivacy</key>
+		<key>MTGResources.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
 		7pb/tiRb/KGE5KXo5P2+XBbJDLs=
 		</data>
+		<key>MTGResources.bundle/template/banner_default/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/banner_default/Root</key>
+		<data>
+		YOKGTEuKSEq9rEoHKSxwxsG1GGM=
+		</data>
+		<key>MTGResources.bundle/template/big201/Root</key>
+		<data>
+		vT89sE8fp+jOVmnVOD4RMltW/nE=
+		</data>
+		<key>MTGResources.bundle/template/customWebview/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/customWebview/MoreOffer</key>
+		<data>
+		jJY4iqhIHujkVNd63TppUoO04f8=
+		</data>
+		<key>MTGResources.bundle/template/customWebview/Root</key>
+		<data>
+		aQxnlwfLyesy54Ae0ScZzUpBt1g=
+		</data>
+		<key>MTGResources.bundle/template/ec404/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/ec404/MoreOffer</key>
+		<data>
+		jJY4iqhIHujkVNd63TppUoO04f8=
+		</data>
+		<key>MTGResources.bundle/template/ec404/Root</key>
+		<data>
+		gvGmaLHqrUXSTCWPHc/RUJBbbso=
+		</data>
+		<key>MTGResources.bundle/template/ecPlayable/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/ecPlayable/MoreOffer</key>
+		<data>
+		jJY4iqhIHujkVNd63TppUoO04f8=
+		</data>
+		<key>MTGResources.bundle/template/ecPlayable/Root</key>
+		<data>
+		++zqRnT4H/8fcxeQ5REJNqvGJ2A=
+		</data>
+		<key>MTGResources.bundle/template/metadata.plist</key>
+		<data>
+		DuRckGiMtmbvOnSd7SvszkHNnsI=
+		</data>
+		<key>MTGResources.bundle/template/mtg_uikit/AdChoice</key>
+		<data>
+		wVsHB1TfRV7QtfbKiMIpzT4E1qE=
+		</data>
+		<key>MTGResources.bundle/template/mtg_uikit/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/mtg_uikit/Feedback</key>
+		<data>
+		2wKVL13pf2oy3SZ0RGWPOrnugz0=
+		</data>
+		<key>MTGResources.bundle/template/native_default/Root</key>
+		<data>
+		Hw2Q0lDHfjFT9UXEFQTIyWtZTxU=
+		</data>
+		<key>MTGResources.bundle/template/video904/FeebbackItem</key>
+		<data>
+		d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+		</data>
+		<key>MTGResources.bundle/template/video904/MoreOffer</key>
+		<data>
+		jJY4iqhIHujkVNd63TppUoO04f8=
+		</data>
+		<key>MTGResources.bundle/template/video904/Root</key>
+		<data>
+		T7GwkrBEyb6v4aqhbTubjlcHJQY=
+		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		93cR/x4ZPqxgpG7jnHaHXM1GIMs=
+		YRhe/bqNArWYLuIEz3gnRqNJ6PE=
 		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		u1G+WPsfZVbTgTMJOEc4n1Q7UzM=
+		UkbBpHDu16ZHY550pUZqSzCx6ZU=
 		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		7UP6VtfeWN+B7njPRf8AaT6fCXo=
+		N7IoVSxyUHtHd2Jjhi7GdwrZCCg=
 		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		u1G+WPsfZVbTgTMJOEc4n1Q7UzM=
+		UkbBpHDu16ZHY550pUZqSzCx6ZU=
 		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		CWzD9vrZvXX7gG0vJVjqq6O62UU=
+		zt/nhGL9KhuBpM+G23PUJlDfZ9s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		YL5VC16IHRrq+woYq97xRrfJapk=
+		G/X56YNDQEYK9oCGJpx7DYfT9zI=
 		</data>
 		<key>OctAdSDK.bundle/Info.plist</key>
 		<data>
@@ -1087,6 +1231,10 @@
 		<data>
 		Xz1idCw7pNgBcIWyZJR8+Hj/7/c=
 		</data>
+		<key>OctCore.bundle/baidu_pan.png</key>
+		<data>
+		JfzIEWqt0LMIs6JusWRWxrZ44BI=
+		</data>
 		<key>OctCore.bundle/icon_alert_click.png</key>
 		<data>
 		OjQdT27kgbixnmYbN8GWB38sFPM=
@@ -1094,10 +1242,6 @@
 		<key>OctCore.bundle/icon_alert_finger.png</key>
 		<data>
 		fzgEpq61Ck/FKJOswJIYB1mjdWo=
-		</data>
-		<key>OctCore.bundle/icon_alert_logo.png</key>
-		<data>
-		C7Z3Pe1TzTR/QXPmvlDPgiz4w+Q=
 		</data>
 		<key>OctCore.bundle/oct_rotate_01.png</key>
 		<data>
@@ -1117,7 +1261,7 @@
 		</data>
 		<key>OctCore.bundle/octlogo.png</key>
 		<data>
-		loe9PmO7hPQsrcxudqANHOUbkgk=
+		BK97CrjaB04Zwi3Swys4vM4xdqY=
 		</data>
 		<key>OctCore.bundle/remdad.png</key>
 		<data>
@@ -1125,23 +1269,23 @@
 		</data>
 		<key>PAGAdSDK.bundle/400001562.json</key>
 		<data>
-		OWy+nAUoSGf18os0/Ypy+FPsaH0=
+		kw52QrHBdA/rdnnSfbzzrh+LoQ8=
 		</data>
 		<key>PAGAdSDK.bundle/400001924.json</key>
 		<data>
-		A1Vbzf4WumplRmXGrkvMh453biE=
+		mbhftt5EhqvaoE9vWLyxyq1OcdQ=
 		</data>
 		<key>PAGAdSDK.bundle/400001965.json</key>
 		<data>
-		0Pe66i+Ln7O2oAGT2tLg2rEFPHU=
+		8a3U+V+2zHkhNboUayGyA6XGUD8=
 		</data>
 		<key>PAGAdSDK.bundle/400002028.json</key>
 		<data>
-		tTGMs0QKsFzKX/8aF5dE9P0mkys=
+		LufwXYq0l95pb8+ur1CCsfWfu7U=
 		</data>
 		<key>PAGAdSDK.bundle/400002029.json</key>
 		<data>
-		uijoBTMtKWICiLnGDujDR0FLdK0=
+		+cGarwyFAbGez2wrNfxweMoS5Eg=
 		</data>
 		<key>PAGAdSDK.bundle/400007896.json</key>
 		<data>
@@ -1177,7 +1321,7 @@
 		</data>
 		<key>PAGAdSDK.bundle/Info.plist</key>
 		<data>
-		uNXTB10Deu+9qTcM94WfbxC721w=
+		GT+IOF6lujo/fyhKO49I53jxu2U=
 		</data>
 		<key>PAGAdSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -1189,7 +1333,7 @@
 		</data>
 		<key>PAGAdSDK.bundle/version.txt</key>
 		<data>
-		QcGtUW69Rwhjk/MdwMpN46dip/8=
+		RxzWhspmbBj8p3+HmTaecGDeIUg=
 		</data>
 		<key>SimpleCustomNativeAdView.nib</key>
 		<data>
@@ -1201,15 +1345,15 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/arrow_one.png</key>
 		<data>
-		6blhOoTOZNGk2+YsrJxABAl/y/0=
+		7ZOQ5/jInTDQOszQy/L5aIVhYxA=
 		</data>
 		<key>SmartdigimktSDK.bundle/arrow_three.png</key>
 		<data>
-		cmtX0Jej3CCbho+wxYY6Mb/GXfA=
+		cE6qWsOakPK0XX0j0UazHaZDu5U=
 		</data>
 		<key>SmartdigimktSDK.bundle/arrow_two.png</key>
 		<data>
-		Co9X3ocdg1r0jRx4QqmTSo/w/T0=
+		1YSTvyXlMxmQRKtOxQmfODIAUHM=
 		</data>
 		<key>SmartdigimktSDK.bundle/bottom_black_gradient@2x.png</key>
 		<data>
@@ -1217,7 +1361,7 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/bottom_semicircle.png</key>
 		<data>
-		40UPPN2Oz8GnM6eWH9DQOgB8LI8=
+		vdD1cj9iYdM60t5gqWqpxJK+p70=
 		</data>
 		<key>SmartdigimktSDK.bundle/endcard_skip_icon.png</key>
 		<data>
@@ -1245,7 +1389,7 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/guide_icon_slider@3x.png</key>
 		<data>
-		6z/6QIRrgcEiIO1wSJbtrb9oeJY=
+		KMOwH4pHSs3JIBY/Q1i9yFb8rfQ=
 		</data>
 		<key>SmartdigimktSDK.bundle/icon_close.png</key>
 		<data>
@@ -1301,7 +1445,7 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_bottom_bg.png</key>
 		<data>
-		GIwo/VHZTfSTswcR7G3fBuDlqg8=
+		Liyv4tJNcFBKgdx8BzWRj3VuOo0=
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_cn_open.png</key>
 		<data>
@@ -1309,7 +1453,7 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_detail_bg.png</key>
 		<data>
-		7Je4shw4BnaE69So4fW98uAik4I=
+		aTSJC2AF0N5mm/q839bsn7jgYx4=
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_detail_next.png</key>
 		<data>
@@ -1345,15 +1489,15 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_rock_image.png</key>
 		<data>
-		9NeunYZzQ6hLXRl4FIqovbWWlvI=
+		i283zmy+nxv235zymCfbU03C2dc=
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_rv_reward_gift@3x.png</key>
 		<data>
-		p9IY/MwajUOcvSV+iwnmZcHwrp4=
+		byUV84sV/5IxjyuTPRUgQ9H3crg=
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_rv_rewarded@3x.png</key>
 		<data>
-		L5AXBhGlpcFK1R+RghWcYZ8nAoc=
+		o+Y3oCQdDTfOuEPclm4ueg9boIY=
 		</data>
 		<key>SmartdigimktSDK.bundle/offer_video_close.png</key>
 		<data>
@@ -1385,7 +1529,7 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_arrow_direction@3x.png</key>
 		<data>
-		5vdCpj58AD4iqSbs2BC5eLiPNmo=
+		Jlf1dg/mta3hjtl+64jLmnBn93Y=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_bg_rectangle@3x.png</key>
 		<data>
@@ -1393,11 +1537,11 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_bwh_spread@3x.png</key>
 		<data>
-		e5/B2X8MuVIasbgKNm6ndR13msc=
+		wxF6nYQMxlVWhs5p32VSo5bAcDs=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_chop_close@3x.png</key>
 		<data>
-		ttnA7H4LeDd3bmaiV1e3VUXD+Yg=
+		qiXfv8F4McGrITGcZfnqhfIAqvE=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_chop_sword_cn@3x.png</key>
 		<data>
@@ -1413,19 +1557,19 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_hand_new@3x.png</key>
 		<data>
-		4jQvrQ4jMNPvPn8ARxgeEEFu1CE=
+		eUWGKpVEDUthJYtx7TCk48iPv7M=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_arrow@3x.png</key>
 		<data>
-		uHiXyeqZkJaUJYjmENl3bzK36RY=
+		a2oiAnwkioHfrmcrfdI94YyAQOI=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_arrow_up@3x.png</key>
 		<data>
-		KGWGT4ZzhHaXYxIyFSdtRWCH9RU=
+		OiFHEbUw3qahJPzGHTGWdds5C3A=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_gesture@3x.png</key>
 		<data>
-		7RoDX8ynwEQ+0xgoDW1fVm9AvU0=
+		ho+IbRYlTQroYhORgzaaUyZfBs8=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_redpackage_v2@3x.png</key>
 		<data>
@@ -1433,15 +1577,15 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_icon@3x.png</key>
 		<data>
-		AoXFhOO2bFLQEwCt5jYfw59uums=
+		bKaF4c0fRKuMrv0DtlwgEepXxhc=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_left_arrow@3x.png</key>
 		<data>
-		Gc0+XQJsOoiWWyvCXzdmminZ9KA=
+		GImorJj6L1fNL3sU2vShx5KLi1w=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_right_arrow@3x.png</key>
 		<data>
-		q+yvwOHhtX89gJy4A6Gxak1b67k=
+		1La7bG7OvGUyxvUYXOUL5slxSFw=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_loading_ctr@3x.png</key>
 		<data>
@@ -1449,43 +1593,51 @@
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_arrow@3x.png</key>
 		<data>
-		x6rXsszLFhQdiGf+XWOuUCofrOg=
+		RsjpEhOkl1M+am/60YWXrg4s9+8=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_outline@3x.png</key>
 		<data>
-		I96yLE0G9CscQxudlBRk6w9EvAo=
+		HlFg0Quo0IQ+jLqjVFRdz9ZIxkM=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_spread@3x.png</key>
 		<data>
-		oTaSUaeCtmgKXmuVYKSmBtYB3Nc=
+		wadqbMR+9ku916bIZDbpZ0WQrls=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_mt_logo@3x.png</key>
 		<data>
-		Le7SXAK2fpm7AfGrDjBg+lEzhac=
+		bnA7I9vObhE1I2ngLHuySNAwhWo=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_offer_adChosices_arrow@3x.png</key>
 		<data>
-		AG+N970jelWFyFDaPTy9yJIYx+I=
+		LHSx7uVDHpHaGZIQ2efENsLElf0=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_offer_com_pop_cancel@3x.png</key>
 		<data>
-		RwSeiI0720EUjKHjOyelW1vFKgo=
+		CbP5iIPjwH3QVzUIPgYHymkQyMY=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_offer_com_vector@3x.png</key>
 		<data>
-		e2d75A1jOVvM43cXYcTZUM0rRCA=
+		Fr76ifwJ++QeDRY63TbSlIrZUx0=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_offer_logo_cn@3x.png</key>
 		<data>
-		XTDIuGcdIWD+BG3sl6CduVFlxwQ=
+		Q1ntE+RgWZGwe9Ug/MQ4B9k1aKs=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_offer_logo_us@3x.png</key>
 		<data>
-		PEF6eJxgpdSFWqU3SITO8ZU9WXE=
+		EU1hQDneQqUojZqvPQx8MXy+8Mg=
+		</data>
+		<key>SmartdigimktSDK.bundle/sdm_shake_icon.png</key>
+		<data>
+		Lc/P1dBNLviF+Ji8sfThdCQhKg0=
+		</data>
+		<key>SmartdigimktSDK.bundle/sdm_small_slide_icon.png</key>
+		<data>
+		4Ud9coQlSmixTedprL2QkE5AhBY=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_smartdigimkt_retry@3x.png</key>
 		<data>
-		sUkn30Pqndj4xPgedKCubNcnle0=
+		Kgf/qjcoY78WMx8HmdXnKyvPzuQ=
 		</data>
 		<key>SmartdigimktSDK.bundle/sdm_smartdigimkt_sdk_logo.png</key>
 		<data>
@@ -1494,6 +1646,10 @@
 		<key>SmartdigimktSDK.bundle/sdm_subtract.png</key>
 		<data>
 		bpTZ+Ng5n9V1buU8eDnAUGfOn5o=
+		</data>
+		<key>SmartdigimktSDK.bundle/sdm_twist_icon.png</key>
+		<data>
+		nlqfg/7cG6yFFCfKnhJwGryBnT8=
 		</data>
 		<key>SmartdigimktSDK.bundle/splash_cta_btn_bg.png</key>
 		<data>
@@ -1508,9 +1664,53 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>TKNAdSDK.bundle/ad.png</key>
+		<data>
+		hxnCwjKaZW7J2NMwbUFjuTiX5is=
+		</data>
+		<key>TKNAdSDK.bundle/ad_arrow.png</key>
+		<data>
+		VYaGqu4P8m1GtXFmbFCDka+xkWo=
+		</data>
+		<key>TKNAdSDK.bundle/closed.png</key>
+		<data>
+		7SFSjFrsl3tQYfiGm/Aw4yw6BQA=
+		</data>
+		<key>TKNAdSDK.bundle/lace.png</key>
+		<data>
+		r1NmLR0m7M+BQCQsocgNem4h0Po=
+		</data>
+		<key>TKNAdSDK.bundle/marks.png</key>
+		<data>
+		msXr1ijnFZrNDd2JrrYn0fDSTXY=
+		</data>
+		<key>TKNAdSDK.bundle/mute.png</key>
+		<data>
+		DqP8GyPOd5i9JujtWf4z2buWzyo=
+		</data>
+		<key>TKNAdSDK.bundle/play_start.png</key>
+		<data>
+		fwPlb8K26x9Nbxg9owXIZog4LUI=
+		</data>
+		<key>TKNAdSDK.bundle/reward.png</key>
+		<data>
+		ECcJVnjQ25+J5neoslvGSbRbfCk=
+		</data>
+		<key>TKNAdSDK.bundle/tkn_icon_shark.png</key>
+		<data>
+		9ENQo6qT7DNqp4xdO/QzQO4+lrE=
+		</data>
+		<key>TKNAdSDK.bundle/tknf_logo.png</key>
+		<data>
+		wc9VIU2BxWF9Z4F/u9wjVda/qqY=
+		</data>
+		<key>TKNAdSDK.bundle/voice.png</key>
+		<data>
+		OLZL9fT2Bg/ofBQnGtLqZL/Lf4g=
+		</data>
 		<key>TikTokBusinessSDK.bundle/Info.plist</key>
 		<data>
-		BumMnALU4NoidgHEgAsMnOuUCVs=
+		veTWiLpzhMWduRXvwncKBYf8NDY=
 		</data>
 		<key>TikTokBusinessSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -1522,7 +1722,7 @@
 		</data>
 		<key>UnityAdsResources.bundle/Info.plist</key>
 		<data>
-		p7vpTNXPNF/zPt8T0TyQ/a1WhjQ=
+		CEDDj3z58FDCd4XM6XwfLX/HJGk=
 		</data>
 		<key>UnityAdsResources.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -1536,9 +1736,17 @@
 		<data>
 		6+hfCdXnixKm+657WUiXeprAN1c=
 		</data>
+		<key>UnityCoherenceLib.bundle/Info.plist</key>
+		<data>
+		qsAlKC22lHvc0TTN2udH84SWldI=
+		</data>
+		<key>UnityCoherenceLib.bundle/PrivacyInfo.xcprivacy</key>
+		<data>
+		3XmCbc8TeadtfcWUSPBTDNIzVLk=
+		</data>
 		<key>UserMessagingPlatformResources.bundle/Info.plist</key>
 		<data>
-		UDabnnCj8wK4kbIpyvkjgeRpbSk=
+		s0ODx8sMxCKkSdzfoXK+Jz4FgyI=
 		</data>
 		<key>UserMessagingPlatformResources.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -1546,7 +1754,7 @@
 		</data>
 		<key>VungleAds.bundle/Info.plist</key>
 		<data>
-		XTDESY3x29rJd5AEd2TtLyzhys8=
+		+bdLhrCNr3FRj8UQl0ul5niL5nM=
 		</data>
 		<key>VungleAds.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -1726,7 +1934,7 @@
 		</data>
 		<key>baidumobadsdk.bundle/bd_mob_gift_notice_bar_bg.png</key>
 		<data>
-		Um43GyIYWpCM+6CoJApb+SB+UYM=
+		aE/EqqYGFkXKB95IpSnWXLlyZcw=
 		</data>
 		<key>baidumobadsdk.bundle/bd_mob_replay.png</key>
 		<data>
@@ -1977,13 +2185,21 @@
 	<dict>
 		<key>ADPADX.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZECtRj5b1rh5lbKAHnxCQZcsdm0=
+			</data>
 			<key>hash2</key>
 			<data>
-			RbyYXZYFPwxzTHkp/gVaIKushxyd4gSIuPKtifhEFxY=
+			Pozwn5oA+R/tc/0SE4b85jjglbQ8zSNe/CeNOw/bum8=
 			</data>
 		</dict>
 		<key>ADPADX.bundle/adpadx_tap_hand.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			AHVx8V2rjIl1sQC2bVPakOhrROA=
+			</data>
 			<key>hash2</key>
 			<data>
 			vZem7pLNgYxYqW9pMWHOp9akUJmeX1cphg+ffjOziLs=
@@ -1991,13 +2207,21 @@
 		</dict>
 		<key>AdsGlobalSDK.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			3L77vGsKKMrW63EpT2z5tO5d/A0=
+			</data>
 			<key>hash2</key>
 			<data>
-			4mGyyDU/RNWV+WfoaFK5oxQLuHt1PP5N4bbojYrWuDU=
+			jjJf7nMyYMRmqiC2JhnSzHuL3gg9HsyC5AJQklJOX4I=
 			</data>
 		</dict>
 		<key>AdsGlobalSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/9EtcEGxvliJS6WqSyAMGN1TBwE=
+			</data>
 			<key>hash2</key>
 			<data>
 			y5cXDuafZAHCK9CZXFBYYkEI7u+LZGwDEwlq24JR8ik=
@@ -2005,13 +2229,21 @@
 		</dict>
 		<key>BigoADS.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xLJro4SPzmfMnXWiS2/NnGqs9M0=
+			</data>
 			<key>hash2</key>
 			<data>
-			Uqhpi3ddLsov6XZtIS2IqZ/tV8yfgpaBise3X2R02HE=
+			37ERDMYOmIxx350E0CKbm/o8LO0ZDXFP0FAmjzCBGqY=
 			</data>
 		</dict>
 		<key>BigoADS.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VwVB4DrRxniTBSdnytv4KkIRJJA=
+			</data>
 			<key>hash2</key>
 			<data>
 			Q2NUz2m+agNUfnd7lHpgEpqo2F6BOs2o6UF4eo12k4w=
@@ -2019,13 +2251,21 @@
 		</dict>
 		<key>BigoADSRes.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			16aYlBuvt33w5kHApotYA4GrGOw=
+			</data>
 			<key>hash2</key>
 			<data>
-			NW45EQydKd/CfvOgG/KMKUCiwdMdZsXiUlr6lK5Oc1o=
+			SR/xPnOqmJwRaJXCztvPtt1akGCZDq6jsW/S3apNW64=
 			</data>
 		</dict>
 		<key>BigoADSRes.bundle/ar.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xK1QLoc+vFpo3qFgQOez5Po46Lw=
+			</data>
 			<key>hash2</key>
 			<data>
 			sc1D2hOdx312ZBmg9Jj/ENBGybNeNvEwQK6ccUuFzuk=
@@ -2035,6 +2275,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_arrow_down@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			iJ+1sd0Aogr2SqtL0lhzMIH3NXk=
+			</data>
 			<key>hash2</key>
 			<data>
 			ZtE6D7l1jgFOyy1sVm04MfHWz01wm0S5VpzVxH3OupQ=
@@ -2042,6 +2286,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_arrow_down@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PUvd7i3JKHPYdM3Mn9cgxKaH0Vc=
+			</data>
 			<key>hash2</key>
 			<data>
 			aQJhhFWYuPCRQNscwccKCERXaetZv82XYUSNEY3V1qU=
@@ -2049,6 +2297,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_arrow_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			deWDnkCbfi0u0+L0xmjJPD3OOSY=
+			</data>
 			<key>hash2</key>
 			<data>
 			R77RgLhVX2uRqwPtH8LZACN/zJB3afLESzHXhZ6NzJ4=
@@ -2056,6 +2308,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_arrow_right@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			iw9yreFcL0fYPgsknrrh0TaI2No=
+			</data>
 			<key>hash2</key>
 			<data>
 			9OBgF1OrFW+m3bWCaIpTZZwPsQJbVp8MAmp2UyP4uxA=
@@ -2063,6 +2319,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_arrow_right@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			i4wlpgbs0Za3GWo7WDPwqFYs5ok=
+			</data>
 			<key>hash2</key>
 			<data>
 			bLA7zxcTQVqNazf/niaPMhiYu4+r1tw9CbHI1mT1RrE=
@@ -2070,6 +2330,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_banner_clickguide.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xsvXqaIHw++KeI6RrGbF+pJa6hU=
+			</data>
 			<key>hash2</key>
 			<data>
 			wjCAt05pZZL5CxfeCEh71uyZcjd8dBJy5GyXBmZJg8Y=
@@ -2077,6 +2341,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_click_guide.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xsvXqaIHw++KeI6RrGbF+pJa6hU=
+			</data>
 			<key>hash2</key>
 			<data>
 			wjCAt05pZZL5CxfeCEh71uyZcjd8dBJy5GyXBmZJg8Y=
@@ -2084,13 +2352,32 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_click_guide_landscape.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CcFVmLqcX6bhtEod49jfuxJZfeI=
+			</data>
 			<key>hash2</key>
 			<data>
 			+zZnp3bnZY+WVMYBRfSy9C2skt81PvDJu+Tg9HkLAI4=
 			</data>
 		</dict>
+		<key>BigoADSRes.bundle/bigo_ad_click_guide_shadow.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			0XXGTiVSpz5tUORYRfs4DqYhaw0=
+			</data>
+			<key>hash2</key>
+			<data>
+			VZo+lBRfBQdA/8LYkqMl2vmBhmrIopwdTtsN/Ak3ZQw=
+			</data>
+		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_default_base_image.jpg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			o1FKL7y3kgcG1kKsq/1cIphIbfM=
+			</data>
 			<key>hash2</key>
 			<data>
 			/3VJffKL0o4c/CSi5afjlEeHNe76c3BYMtElVffYj3k=
@@ -2098,6 +2385,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_feeback_arrow_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Idch9k0ZIfGdZQOR0vt4GrI1O6A=
+			</data>
 			<key>hash2</key>
 			<data>
 			mod+179w7XDIpYLUVjcAf0m2B2agvruMeBwaWbHf/t0=
@@ -2105,6 +2396,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_feedback_info_gray.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uUqKH3+IrvJJxpLCgV4TU+zm4OA=
+			</data>
 			<key>hash2</key>
 			<data>
 			ZfcypLdsGR2+etTRqAGLVS83HPe9aZHFoiJzld1Y2Wo=
@@ -2112,6 +2407,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_flash.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			amszDEkToevfJH24pumsK6+wsLo=
+			</data>
 			<key>hash2</key>
 			<data>
 			dPI3DlpA+QbFBB2mI+UCT/wU9J3gK5imrvrpH0vsyo4=
@@ -2119,6 +2418,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_form_privacy_select@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			r07T/h/SsOHBxPOEU1DOZAdWbfg=
+			</data>
 			<key>hash2</key>
 			<data>
 			GXuUk7FJfeVk4EjD7dRWOnlb86LGDh1740U3eiAbwtM=
@@ -2126,6 +2429,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_form_selected@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BXdGz7UrLbgmZICJq79DayLsTTU=
+			</data>
 			<key>hash2</key>
 			<data>
 			EIX9X0FGHhjv5ovLVkgF7qOsEPc4HlscnllqhfYHgLY=
@@ -2133,6 +2440,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_form_selected@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			mDfyL306oQiNvM8jVSOjnEFcSOA=
+			</data>
 			<key>hash2</key>
 			<data>
 			/R7bLU7OS2Kcse4o+YahD2kt7Y6GlIRI4vp3rO0OH/g=
@@ -2140,6 +2451,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_form_success.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			O3+hCs7n5x82kCt6NINDCWei2Y4=
+			</data>
 			<key>hash2</key>
 			<data>
 			yW8LLj4mKXWwi1CJlSMsuhdMQoL995SRb0qWkQPY+Tk=
@@ -2147,6 +2462,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_ad_label.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/bSlY/mIL+5Myb+uHL9mRZDS0tA=
+			</data>
 			<key>hash2</key>
 			<data>
 			hapozlWoj7OW60Q/rpWwSuZ7XDstKK44P3B6d6rG1F0=
@@ -2154,6 +2473,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_back_gray.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ND8NzRJ3t484x25RzpBbec6ollw=
+			</data>
 			<key>hash2</key>
 			<data>
 			qrmbIC+G1+51EysEeKJ1Gi9LfWQLNZ1oeZjKIdZKLFA=
@@ -2161,6 +2484,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close2.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XMiWyBqBfEalS3N52do6tWVQgms=
+			</data>
 			<key>hash2</key>
 			<data>
 			75OpfKIdYikoFQFJ60OVgjrUlaNP9SEnBsD1o8H1Xog=
@@ -2168,6 +2495,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close3.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			4zQfkt1t/1wm1CcrdRF2sbQ9RsE=
+			</data>
 			<key>hash2</key>
 			<data>
 			kX9iqrOIKMw/bf05wimKYjm7lG4K9E3+X+EBL7tpBtA=
@@ -2175,6 +2506,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close4.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			4jrEx4AfmcwtlYU8UF/+pCp1cRk=
+			</data>
 			<key>hash2</key>
 			<data>
 			8KofLBijnsOK1CL/kaHAlrKi5KXD2CZL4MU9gkwAXQk=
@@ -2182,6 +2517,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close5.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			aaBcxwGb8wtMflZjMlT5oR3Un+0=
+			</data>
 			<key>hash2</key>
 			<data>
 			QLBHp2YG/DuW3fROzzZ+H5bEUWjWnuGnXfbUlOrnnzw=
@@ -2189,6 +2528,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close_gray.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			I3yw6CtK+DPYk4TV8zGGSJOnHp4=
+			</data>
 			<key>hash2</key>
 			<data>
 			vPVGzB1aXYTIHHXlOxvyUsdOsZAjrt1wc6naizd5WCw=
@@ -2196,6 +2539,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close_white@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/kAEpgRrP164mjNOzrCVqygfD0s=
+			</data>
 			<key>hash2</key>
 			<data>
 			lY4sNht/8YzFfB7B3bjoE+IeNSIMPrbhSljnU26FakU=
@@ -2203,6 +2550,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_close_white@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZxPjkIYHTJ/ZygdPFbfn1SMKSys=
+			</data>
 			<key>hash2</key>
 			<data>
 			MvZSUIJ0BarVXLTXVtvgm/pTTx3sgIvoLpqRz+ojRrg=
@@ -2210,6 +2561,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_feedback_complete@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UyOMEe1IyMidSuEjQPs7H72CV4g=
+			</data>
 			<key>hash2</key>
 			<data>
 			voglMtBbxh/G0W4h0IX792f9wBhO0IE5Aw60LDOeLMs=
@@ -2217,6 +2572,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_feedback_complete@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hNHJua3nU7faCOj5QPgg4W4hT3M=
+			</data>
 			<key>hash2</key>
 			<data>
 			ZOWEYq62cKpjpm7fJJGpPxhCmZqwleso0NZWVlO1TMA=
@@ -2224,6 +2583,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_feedback_complete_big@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0Ly2KIwUeyvc9fbM+7NAMuI+TDM=
+			</data>
 			<key>hash2</key>
 			<data>
 			jOHl4XWdTZymTks89MZ5IMm/QkJ7LzkSf6ijVAO4n0o=
@@ -2231,6 +2594,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_feedback_complete_big@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dHffEDzx7AiCy5gCIa5nabZcF5k=
+			</data>
 			<key>hash2</key>
 			<data>
 			xchYT9hiQ71FnX/M/ElqlCRnNn9fXMXkv379ohI0fgk=
@@ -2238,6 +2605,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_mute@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ACXNk1QNDrGyQ3j4Kplcoz1CJ/I=
+			</data>
 			<key>hash2</key>
 			<data>
 			aAPzHAindK34wIMEu4DGjWp5zQ5Ac9MwxnKQOgMP2pw=
@@ -2245,6 +2616,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_mute@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			A0RAnp52nLHStuGcSvKPGrgcyV4=
+			</data>
 			<key>hash2</key>
 			<data>
 			VEezlDm7rlZjCCzJ4rnCjkCBcdMBq96QtrTXxzWRZqI=
@@ -2252,6 +2627,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_pause@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VwQd41Vt5MR+T4wG/pbtMvuNGE4=
+			</data>
 			<key>hash2</key>
 			<data>
 			R0hyxMqgAknp4Ang31uKi/bzMtIxAB439jPPp+wF3Mg=
@@ -2259,6 +2638,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_pause@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			3kSWmImxi9U5/0tduHL6orFEe8U=
+			</data>
 			<key>hash2</key>
 			<data>
 			/oUvz0vk0kk0j1PWhLYLlCcXWO0Tt+KHOabBeh0DWGI=
@@ -2266,6 +2649,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_pause_small.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			F2DaTwtJ+6KhoqI0jqTkej6x82o=
+			</data>
 			<key>hash2</key>
 			<data>
 			zTMxAmZTD5+74mde8R2b1OMdKz2BKSeS1gDsrJ5lkcM=
@@ -2273,6 +2660,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_play@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			G60m6sZ+unEwuzcEbszlD9+PDpM=
+			</data>
 			<key>hash2</key>
 			<data>
 			v8w0Cf6ocri1hZeALI4bHxY/AAWSnFGMLz00KSO9oqg=
@@ -2280,6 +2671,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_play@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			man0ZXIVIVnHJ9l6jiloyg/gPxA=
+			</data>
 			<key>hash2</key>
 			<data>
 			ROjmG60r9B0bYDbs7gCQaTmeivYEBxi6aBqRadE/XSY=
@@ -2287,6 +2682,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_play_small.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BfA86Sdh+sq4sz0+xIq5X7nRD68=
+			</data>
 			<key>hash2</key>
 			<data>
 			uIaNRXzuSQnjecd/VrDR+pv8zPlivpa+qFf8rO0Vpkg=
@@ -2294,6 +2693,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_unmute@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XdA0GwJFBKdYTCjshW1EolMBkzs=
+			</data>
 			<key>hash2</key>
 			<data>
 			9Z6EzfcCrbCVrqa+zOIzU0E5bhX+B0HitqlrqBQl2qg=
@@ -2301,6 +2704,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_media_unmute@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			j43e5ekYzysMiRcbgHI+sFXXwuU=
+			</data>
 			<key>hash2</key>
 			<data>
 			Y650XuC6uuzDhRBywouRM0KiV6W5+nHbrLuyh+uYk/4=
@@ -2308,6 +2715,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_report.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0Ptd8j2yww43XREUkWMgc+YVC5o=
+			</data>
 			<key>hash2</key>
 			<data>
 			EbsY/w8KeHet0Uujk6z5w8UuvKzsUcedbikpJyPRx3I=
@@ -2315,6 +2726,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Q9eeCym3U3gfiPYqGqIIo82j+O0=
+			</data>
 			<key>hash2</key>
 			<data>
 			taaeQRA7HfNUzXiI8+3ckkhBt2HEdvR0yxUGlH7ZNIo=
@@ -2322,6 +2737,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_star_half.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fD6PTlXIg6on5SQ19BawqXqr5XY=
+			</data>
 			<key>hash2</key>
 			<data>
 			MeopKN45msC4S8yVPpHeEQSV5QnPHF72t559MCy9TpI=
@@ -2329,6 +2748,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_star_half_white.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Fz9gXc84a60VeR5d0fQMY1Ax2cI=
+			</data>
 			<key>hash2</key>
 			<data>
 			VY1dvDmd4THCJ5fejmmucQhq4gEzn2EEdiJGg+08Ixw=
@@ -2336,6 +2759,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_star_normal.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ciJ8HKTHvHno4ehH+BN6jK0A0QA=
+			</data>
 			<key>hash2</key>
 			<data>
 			cBCeSvxRYVtWwJhSYRePUNES6ruOk88CX+TJ0mQoYkQ=
@@ -2343,6 +2770,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_ic_star_white.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yMi8X3lpixwt/MUt11vLTzXety8=
+			</data>
 			<key>hash2</key>
 			<data>
 			F5j7Z9FnLUtB2BerIE4UX9XjfoQVQTiputZvFrS9/Bg=
@@ -2350,6 +2781,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_icon_default_img.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gJsjGIFjsg1bNItD54eqCtSifss=
+			</data>
 			<key>hash2</key>
 			<data>
 			i9M18KgAyhaA8ZvYMtSIr267Uh1R7VbI01CBWpYm57g=
@@ -2357,6 +2792,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_icon_novideo_default.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			4wOWjP7Zm3wFp8s3aan1muvMBHA=
+			</data>
 			<key>hash2</key>
 			<data>
 			w8S588OGp2DCbZWbNKUJncXK7X+9EG/TBPRTXr2ebFo=
@@ -2364,6 +2803,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_landscape_slide_view.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			GMW5tCn0u2VYHJQ5a4n29Kg5BEI=
+			</data>
 			<key>hash2</key>
 			<data>
 			voUb/4RP3C38OrxIUG7cs+2DeYdVFYGrZcdkreoiqeU=
@@ -2371,6 +2814,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_slide.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5MC8wUASxiCN9X5gNiogRISIR0o=
+			</data>
 			<key>hash2</key>
 			<data>
 			HK0SvImvMih5zlPIrXy1gMLuOcni+47l9H11rcX8imw=
@@ -2378,6 +2825,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_slide_guide@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			IDlsEHpTtmMJnmGv0KKab+2vt7c=
+			</data>
 			<key>hash2</key>
 			<data>
 			07dUwk3HHYY6NtqJYP98DNlyAmEFomucdVCDF8loXW0=
@@ -2385,6 +2836,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bigo_ad_slide_guide@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BEFMAyN8sNO7XkftMghrvvZ15XQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			Ty3ofZD4HayFSnXkqptG5M+uEMi5ySC2TMjkZL6Onw0=
@@ -2392,6 +2847,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bn-BD.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BKhu7Fw2R2Gt14ipcoGmAgQ/nCo=
+			</data>
 			<key>hash2</key>
 			<data>
 			sUzBnB3WlgX7UONjLsDnRYNPup8W9xZDajXCOxdgro8=
@@ -2401,6 +2860,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/bn-IN.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gkaNMlOhc77JHn84SkF053/fPh0=
+			</data>
 			<key>hash2</key>
 			<data>
 			YjDEDseAEuYdEL3I8j1LzjwJ2MHoRhhxgqZiP0qs2Dk=
@@ -2410,6 +2873,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/de.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zQrP1VyqeJtbLV/t1nQz3Hv3gGI=
+			</data>
 			<key>hash2</key>
 			<data>
 			bhOXkVrkAP5ktm6PccW34RUy/zvIpPUKM+AOZgvvQu4=
@@ -2419,6 +2886,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/en-IN.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			buyULBgIxxAvVrIU3IhAuTjyibA=
+			</data>
 			<key>hash2</key>
 			<data>
 			LnERpIZtvGyGGShcAWjncY8S9LcXaf8Qga0yzx4hI5M=
@@ -2428,6 +2899,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/en.lproj/BGFeedback.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HGtLta+Nk3iXnMTpDQ0wGi3igso=
+			</data>
 			<key>hash2</key>
 			<data>
 			9n45W6dP06nFvXxbY3SMDgA7FuAzhxTSyT0y1rZArY8=
@@ -2437,6 +2912,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/en.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			81f9Q9G+D1DLV0TDHHxQlT1ET3c=
+			</data>
 			<key>hash2</key>
 			<data>
 			tWt36FvlmFJWV0bX0qC4sdDgZ8Eq0Zuxg+WY/yz1yHc=
@@ -2446,6 +2925,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/form_icon_back_up.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LMokXx2jP+az7gVbCQJxdbKVjFw=
+			</data>
 			<key>hash2</key>
 			<data>
 			/KOmrenLFud4ATz+unL2nXDXrwa8+H3iBgkCG3fimYE=
@@ -2453,6 +2936,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/fr.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5HofZ+ng79NAP3KV/b/OR90v8AU=
+			</data>
 			<key>hash2</key>
 			<data>
 			kHu8t+CxQimUXvPpmWWNvcNh8wmXTOy9sfOetpagzmY=
@@ -2462,6 +2949,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/gu.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zhUYePKhJKx0StzOADCMVXgF0ls=
+			</data>
 			<key>hash2</key>
 			<data>
 			Z5HUz4eboP5gtjWA7vOMN+V2LgvZFblxx70n210s1u4=
@@ -2471,6 +2962,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/hi.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tulGezjqgW787jAqhntepHECAHA=
+			</data>
 			<key>hash2</key>
 			<data>
 			didoi7kGQ0y3GtkId/S08QA9KBY4BiLrntk8fylrsYo=
@@ -2480,13 +2975,153 @@
 		</dict>
 		<key>BigoADSRes.bundle/ic_close_gray.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CZSuGkWhQEBSPwJFf4QDCxGeh28=
+			</data>
 			<key>hash2</key>
 			<data>
 			oDwe33ELIa3YF1/Crkbq3k2X7q3yKBiu0x9Z2L+7nIU=
 			</data>
 		</dict>
+		<key>BigoADSRes.bundle/ic_web_back@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			tgnJ4Uson/3KJ5mZz7rCSORdlEY=
+			</data>
+			<key>hash2</key>
+			<data>
+			U/HULGv/ytvZMZ9Jk1dyYWaZhzzbjwYv0OaHP+2OqNg=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_back@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Di9dk6vgOG0ebvA2VNwRsh4t2PI=
+			</data>
+			<key>hash2</key>
+			<data>
+			bY0bRW3gw6j0qdufLmz3/8DWYrgZnbZgpFLAJCh8Uvo=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_copy@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			yJ5VThh5fH4dcNmNKroJ+pFiEq0=
+			</data>
+			<key>hash2</key>
+			<data>
+			W0/+9bvO8wH3gYyN450BdTdFG3x9hJ+Uq+x7GfQnb2o=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_copy@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			L8pFx6F2y+W98w4Rfg8uIoBcJ3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			XskFdnPwvRh9XsvwHBh8i79cpXG4DPHHTG3ReRrhMPI=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_forward@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			onm+uzJ1gUgaeRxBxAG1fFxeZII=
+			</data>
+			<key>hash2</key>
+			<data>
+			6nmFkChcuTJQPh9pDPGJrCDxG3bQdkShX4qnuwXdgtA=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_forward@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			GYJzuDQkLyxQx/A1JPPJuJoPyGk=
+			</data>
+			<key>hash2</key>
+			<data>
+			Ez5K1lYvkEpsOl/BpwsK7P+RAjlRjs3VQbA0P7Rk0jk=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_global@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Hvve1H0jwXY+fLfMF3Crz6saZZo=
+			</data>
+			<key>hash2</key>
+			<data>
+			FbtZKOnvqbmphLu0vpLZhpXOigNYMmvqrlGRG04A1WY=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_global@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			ofwUco2t9VwIp0Y5YuIIWVaZ6QI=
+			</data>
+			<key>hash2</key>
+			<data>
+			nQ2V4gZQa0YmyVedWKB+2PGjdlmDb30dCGkgdYgIGh8=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_refresh@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			G2+ZzqJE8HE96HokPv30ycrZKkM=
+			</data>
+			<key>hash2</key>
+			<data>
+			aIwVH4oR0kaY9aDShnkcVYEoORNsUnZJYwfud+vC7+o=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_web_refresh@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nbnOSRFg44ISNNmJStLEgIxy9FI=
+			</data>
+			<key>hash2</key>
+			<data>
+			lQhPFRNKSn7E9/zXigswChdJX+9Kz0cjWf1GUtO83ig=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_websafe@2x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			s0dyPuJYhUuSysS2U9Tcc9yxDC4=
+			</data>
+			<key>hash2</key>
+			<data>
+			Xq7DolBmXIZlBv8WWntgr3rhbDUnavg0YOGiCd2c3qY=
+			</data>
+		</dict>
+		<key>BigoADSRes.bundle/ic_websafe@3x.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			I7HVbhyTupRJyYyPmUOO193WxHw=
+			</data>
+			<key>hash2</key>
+			<data>
+			AHvPbTPVxJfKqTUw5CarKA/w7AJlVT+BMRV4DuJ45cU=
+			</data>
+		</dict>
 		<key>BigoADSRes.bundle/it.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			j3chvqpItILalhAkNb/0u5h2DsY=
+			</data>
 			<key>hash2</key>
 			<data>
 			PjoF4IRaECwtjfw+MNC5gyYxSM7s9e3Htno104bWAdQ=
@@ -2496,6 +3131,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ja.lproj/BGFeedback.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Q4yeDp3p2hDwmE6YoCjwgOiTZOI=
+			</data>
 			<key>hash2</key>
 			<data>
 			Y7gSoIC6vHj/Mx+kP6FicMCDVApKgWV3uCyD8a4dv0E=
@@ -2505,6 +3144,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ja.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PwzjmMffxVxyQ9qPuIPuOrHNMsk=
+			</data>
 			<key>hash2</key>
 			<data>
 			YxhIXOfgmukKv4ARcqoQOqCtnHv/H3J0TuSRDjz6hWw=
@@ -2514,6 +3157,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/kn.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EB+buSL4ol+VMYv6UcTAZkClmi0=
+			</data>
 			<key>hash2</key>
 			<data>
 			ttyPLKBcYuKDSlSV8RO3yuBci9vfYxapZ5pxeElAtuQ=
@@ -2523,6 +3170,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/mr.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/Ce3I5aU0rJL1oSf86+ykrVtfFA=
+			</data>
 			<key>hash2</key>
 			<data>
 			Sn0PprUa5tlt8gIt9cSm/peWihhiq7weLMXd/tVs7x4=
@@ -2532,13 +3183,21 @@
 		</dict>
 		<key>BigoADSRes.bundle/mraid.js</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			REeAO3WjFHdQ2p5H3kKBWqk44RY=
+			</data>
 			<key>hash2</key>
 			<data>
-			yYDbn7gqO2kA8mJ2eZulUiL9KlzNLWe1OzRlolBuz90=
+			tvDcg3Y2tcDPcpIjPNinRqm9UDg++h9TnjvPjP9YqvA=
 			</data>
 		</dict>
 		<key>BigoADSRes.bundle/ms.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DR1QWmhn/V1ENGnvnwuQK67WaY8=
+			</data>
 			<key>hash2</key>
 			<data>
 			F2XbqoRhqxAZAHdEW1U+t6LRvgER2darKZRgwYVJopg=
@@ -2548,6 +3207,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ne.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			oI5QhS43pOFAx/UemPI06Nmaicc=
+			</data>
 			<key>hash2</key>
 			<data>
 			tANnc+OCusoIhR6Q9f9rYkXFo6xMT01scQOiZfvDmhY=
@@ -2555,8 +3218,23 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>BigoADSRes.bundle/omsdk-v1.js</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			e1FXpWB7HOhEv1uSiqPuk8J56AA=
+			</data>
+			<key>hash2</key>
+			<data>
+			FkjRdL8S1xKs+cUyJgLMzarl1n62SgpnMNGrUSiXDLo=
+			</data>
+		</dict>
 		<key>BigoADSRes.bundle/pa.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OJc7IXEtTGCl3nm7H1Gw8cVoLWI=
+			</data>
 			<key>hash2</key>
 			<data>
 			BrMBg/YFpv7t46OYJI8yHs9g2vDQe3gTctmhl7fDNeY=
@@ -2566,6 +3244,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ru.lproj/BGFeedback.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kJNmx1mFxsm3a/NIoNl00dspjCw=
+			</data>
 			<key>hash2</key>
 			<data>
 			tl8ykW9frvYeMC0oVQobtBDLzBGyFA6kbOENls3sQZA=
@@ -2575,6 +3257,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ru.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UUR0qS9JqsIlD6IguAhVOdDRW+I=
+			</data>
 			<key>hash2</key>
 			<data>
 			2wKS6SM6d2NxQkzwFxQlH4w+fDynLodSbFOV23S0LLs=
@@ -2584,6 +3270,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/si.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zFnMuPj8/fJM5qxX1B9JzrFPWMM=
+			</data>
 			<key>hash2</key>
 			<data>
 			jeS0HoWpf4mVt2bEgo5p+zj7nIM5QPmnld3gawG8lxk=
@@ -2593,6 +3283,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/sv.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			R07tyMYcft3rpJjGnbZR0j0rGTk=
+			</data>
 			<key>hash2</key>
 			<data>
 			Dp6ilGTKsuFSQOSifDsNLcrNxWEPWgd9JMr9ltaTloU=
@@ -2602,6 +3296,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ta.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gJT6xscR5K5tNweQMtoKRw5ubeQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			E0+C7ohB4GIvOSU3JC8pGAHrQZjspKrATJvZMHg2+lQ=
@@ -2611,6 +3309,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/te.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DpktlomhfI4PmHJWk5OsL08caAM=
+			</data>
 			<key>hash2</key>
 			<data>
 			aX2niTiVPiKJT7W+KP6zH/iTmDhjLo/rQ2g/oN5OG3c=
@@ -2620,6 +3322,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/tr.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0Uhle1a78fzO8w/TvBvWvF6HAkY=
+			</data>
 			<key>hash2</key>
 			<data>
 			8ohFqPnJxwpbyqDAKoapnr41GT/grnapw18teQifMB0=
@@ -2629,6 +3335,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/ur.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			jGGnCyx1gL8FW6MfjB4nQXlbKeY=
+			</data>
 			<key>hash2</key>
 			<data>
 			y9k6Jvcu2rMLkrxu7du97cJ+1ry8KUe//5Tqy57Z3Fk=
@@ -2638,6 +3348,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/uz.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/jgWbb1mqHF0McHqxH3i7p8WtqU=
+			</data>
 			<key>hash2</key>
 			<data>
 			bIpxGrMsE4ck5vzJzOUfnGG/96QgQhiSt/wuYYVQ6eo=
@@ -2647,6 +3361,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/vpaid.js</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ABTj2sd+xNgV/LqRSWkiqlY3RCg=
+			</data>
 			<key>hash2</key>
 			<data>
 			mypII4h1C7T402xvq+hXGtw3/DjHlEEWVjA1IA5c4K8=
@@ -2654,6 +3372,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/vpaid_iframe.html</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lS8HDeliALLXGAGrZaYWUm8yyBA=
+			</data>
 			<key>hash2</key>
 			<data>
 			wX8+N3R4C7DcbqF533E5RMQ+TP3L0zVt/TxzkxvZpVg=
@@ -2661,6 +3383,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/vpaid_player.html</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+OigvQWeaR/jdVWJ9Yj/gFt679A=
+			</data>
 			<key>hash2</key>
 			<data>
 			Tzq76RSJI/ef0kaFz/6NTju9hv6XqqCgwDeejiqNfV8=
@@ -2668,6 +3394,10 @@
 		</dict>
 		<key>BigoADSRes.bundle/zh-Hans.lproj/BGNativeAd.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kYxzoq8DFXOhOCKnmJY0kyWzKUw=
+			</data>
 			<key>hash2</key>
 			<data>
 			Gf/wWICI3AN6dJPDquwwRHEhJmWY6OcvFn9atBMWRVs=
@@ -2677,13 +3407,21 @@
 		</dict>
 		<key>CSJAdSDK.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/srAshc/puSMS3CiZ7xAJ9XzKms=
+			</data>
 			<key>hash2</key>
 			<data>
-			Yo3h6mShCPpz0VyN8DC5blj03i/ZWaDjyLFQ8jsVkWU=
+			vHc/4CEjJKMq5PEbBlIjKJN7Mmgiioc4MhdsVo4l8cY=
 			</data>
 		</dict>
 		<key>CSJAdSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			pF8xPi7zKrkGfKREIbmLqqcljXY=
+			</data>
 			<key>hash2</key>
 			<data>
 			CcdRIt+oSc1hEIoyNFaIWG9ecqnR+PbJDz9skN0ZDLw=
@@ -2691,6 +3429,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/backup_ugen_dsl_1473.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Iq7KKkRrauXVz97PTSmPg56XEzg=
+			</data>
 			<key>hash2</key>
 			<data>
 			a18PiRqLt47GtlfjVYzdW03TTBw27bNoS+BklMTav0s=
@@ -2698,6 +3440,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/backup_ugen_dsl_1487.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			V2c02o19Ww1JcT164TMQcN11Vh0=
+			</data>
 			<key>hash2</key>
 			<data>
 			qORtfeGJutrG/AQ5ir80bIH7Sa4zJ6Lo/EheB4oMVyI=
@@ -2705,6 +3451,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/backup_ugen_dsl_1489.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cgXS34MrgeV/aws3/BcZLq2+Jbc=
+			</data>
 			<key>hash2</key>
 			<data>
 			fHna5NvfvY4F3+ijfejDa2R25hG5yOMa2cnVlgZpVJU=
@@ -2712,6 +3462,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/backup_ugen_dsl_5867.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PPtdWOvz2oXbnCm55TBoOTGjOAg=
+			</data>
 			<key>hash2</key>
 			<data>
 			iJMpdud0Kjn76BpiHisC98eLRGBhJ1IlY5+IIsxdmoI=
@@ -2719,6 +3473,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/backup_ugen_dsl_7563.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DKCJpEhHGAaEr7YO4zB2eOzW38s=
+			</data>
 			<key>hash2</key>
 			<data>
 			TcxqQEgVk+ZH4EksXwzxO+nW7vTs1mWKCxluCf35wQ4=
@@ -2726,6 +3484,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_adStar.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WBQGB3BGG16q25wBVOBD2YBU22Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			GuLOlod/SWLXlcfcVlgD4OSDXs9tealy6XdGliYucDc=
@@ -2733,6 +3495,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_adStarEmpty.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9q+T+VwJlVCG+2vycrtTkdSKLSw=
+			</data>
 			<key>hash2</key>
 			<data>
 			xPt84vSK5J4qpO7CPbqtgPxHDnu/YdlwP9Lh3lJYnro=
@@ -2740,6 +3506,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_arrow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1J34zDVaVo68TxpDnPLE3kS/NIA=
+			</data>
 			<key>hash2</key>
 			<data>
 			H89x1buR0Atu65RiyQzGAZVZrtNc7UbOfCtRdR1e88s=
@@ -2747,6 +3517,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_bottomPause.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			a4shdYI/dL4qDBwYOSonbxHswng=
+			</data>
 			<key>hash2</key>
 			<data>
 			4OcVKRrpjJLONuFwELQNLybIizhAKppv5P9qiusLojY=
@@ -2754,6 +3528,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_bottomPlay.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			N0/+KyFobg5Ks38Aji13H/nkKvM=
+			</data>
 			<key>hash2</key>
 			<data>
 			/lq23e4r+2eQBh+/JSb9EKHhM6RiW+W/gM0cJadecr8=
@@ -2761,6 +3539,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_bottomShadow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			om2iMXJeqkAldk6oydxAKlb7VH4=
+			</data>
 			<key>hash2</key>
 			<data>
 			3bYAptx2OWbbkddhdJNASVAV9frS6rKS2OC5Hp7Jl6U=
@@ -2768,6 +3550,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1qvDX73CMafSHJQJ/zn2uxq+PVY=
+			</data>
 			<key>hash2</key>
 			<data>
 			YkQMGkmL9pbpEKwfZhevkdIpOFqiKZzKGbJmSVPIsAM=
@@ -2775,6 +3561,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_copylink.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			QtBI1ppQPb4RUvh5/zTb0rrDYW8=
+			</data>
 			<key>hash2</key>
 			<data>
 			+qyjWUJGQ5p/vwYvwZYdFStkG86bHFu8107VbML9IW0=
@@ -2782,6 +3572,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dislike.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			534MCPA9V2ROD1v35fYBEEAryD4=
+			</data>
 			<key>hash2</key>
 			<data>
 			7fcgLYlp7PRWMaunc1n4fDkbd12sM1BmGZHqWOlFyJQ=
@@ -2789,6 +3583,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dislike_night.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			05kl6BfH+EmB8v70o9GH9ge8eOU=
+			</data>
 			<key>hash2</key>
 			<data>
 			GdVhzChopjfm5RSd0yKYS0I3tsgXjDef/bRvTFHsI6w=
@@ -2796,6 +3594,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dislike_pen.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			JuNAjHVN9dfoyB0smQ/Cdlo38VQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			23ObRXwsLAfcaR7W2rMNLdmYn+53Q99twXf/M4oPvIU=
@@ -2803,6 +3605,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dislike_pen_dark.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			53Gg7ZsEggvbtIhYDU4mr9YdWXE=
+			</data>
 			<key>hash2</key>
 			<data>
 			OaqLnOaBPGX3JvrVbWl6+U12HtDw4md7XGYa1JoMhlY=
@@ -2810,6 +3616,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dynamic_default.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ma9QiG/dWeVDJZkcTGq4zWAU0yI=
+			</data>
 			<key>hash2</key>
 			<data>
 			j4tqAwu+h6IiJE48EXwjPvfWNOFP5NkHmYDchlQJ7gs=
@@ -2817,6 +3627,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_dynamic_user.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OqfjFD3NJDatV5TmJeB2IWDJIZs=
+			</data>
 			<key>hash2</key>
 			<data>
 			FexoThRf4jdIsmvwSubUsllXNRGoIRtzytsSnzN8IYA=
@@ -2824,6 +3638,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_endCardClose.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tY6S2pUEnurr8GtBnVZgXp17etI=
+			</data>
 			<key>hash2</key>
 			<data>
 			9eiXUPWKn8cPMpalwXwvgZ5Crlny0/9Zp1xFWQ3hUwE=
@@ -2831,6 +3649,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_fastBackward.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dYJPHNqlyE7cH1jr6tURSzcTmS4=
+			</data>
 			<key>hash2</key>
 			<data>
 			QHDqN88Lw9A367gkMcJxDy8wU9Y3t3ZaCSz8nl1yt8k=
@@ -2838,6 +3660,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_fastForward.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0OPULslc8EWZ0CL96oB4iqmLzc0=
+			</data>
 			<key>hash2</key>
 			<data>
 			xRYBhV2dZfXbdn5gCwcw0ZotxmncC0o5dkx0A79rZKA=
@@ -2845,6 +3671,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_fullClose.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rFUHkVQNBJgd7oZOUDbJFbGf+FY=
+			</data>
 			<key>hash2</key>
 			<data>
 			7a2E8dvmUd0KTqswc2qkICfvsunP62196/TrPydhmUo=
@@ -2852,6 +3682,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_fullScreen.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Jc0esD3JxjuKp4sYFFIn+xaEFXA=
+			</data>
 			<key>hash2</key>
 			<data>
 			EVhAi8pz6bFC8J7C+7i9bkRMkHhteRKFRStn3FgdJuY=
@@ -2859,6 +3693,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_handle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			s/0VWLirC3H9JJPf17i8xVUzpSY=
+			</data>
 			<key>hash2</key>
 			<data>
 			XfCwHaaPXP5JjooU9WpMQZUp7Oije1VbB7i+3fVBbNc=
@@ -2866,6 +3704,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_handle_switch.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KujmkIMLyRi/sQ1+ErQdikCTLAI=
+			</data>
 			<key>hash2</key>
 			<data>
 			OVDQNETSOlYT7tyZUO+hUOW3ZIvLtLV3dakoIHeyG18=
@@ -2873,6 +3715,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_leftback.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+11rLOpHiLe/vYBG9psWq0h+VmE=
+			</data>
 			<key>hash2</key>
 			<data>
 			5RXxEYiVkusLbYK2q7U/eN4YDWxVPQKbvOBF44xjzxg=
@@ -2880,6 +3726,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_logoAd.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bkRNvhSjy/NNPq3LCXADGlLE+Dw=
+			</data>
 			<key>hash2</key>
 			<data>
 			z037jK0TE8bzCRsqK1Ar8ro6ctzn6vrWrhyFj6rpL5I=
@@ -2887,6 +3737,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_logoAd_backup.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			mYPG2eZVZwC9M80TlV1G5JrqO8Q=
+			</data>
 			<key>hash2</key>
 			<data>
 			eTUbPaZ8cfbA7hpvMA+agVdWepqL7G97l1cb7JE1Wfk=
@@ -2894,6 +3748,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_logo_reward.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			JaHKnVbU40y+eoscPfEUZ9vhRZQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			X/o+SoQ35FKxqO77wvw/zK8Nh0ZJ3DbFexC1A3o1gzI=
@@ -2901,6 +3759,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_marquee.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6KiXPJQm2zIveee4LRJ8lG167ns=
+			</data>
 			<key>hash2</key>
 			<data>
 			EnWCkIdF3CGqf5lQ9o5QQeMlCJv5Q+hHVkMdZBxhhYM=
@@ -2908,6 +3770,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_more.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5h2i1fcIUa3YrMPY9bc36LQgkW8=
+			</data>
 			<key>hash2</key>
 			<data>
 			w6N44ikGElW2sPIE6+g1klDFm1z5hAiSLwlWH8qixLE=
@@ -2915,6 +3781,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_pause.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/ledF8yNulhV/ePvQmlkLq2M2gE=
+			</data>
 			<key>hash2</key>
 			<data>
 			UO9P5FtwEJkWKHZaox5kgzrlHO2VZCdqcykxa6Iv7xc=
@@ -2922,6 +3792,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_play.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KvbQcSQr72Q69PEr/Ov/YALOJas=
+			</data>
 			<key>hash2</key>
 			<data>
 			n5MLkbblpIG15isReWt2Wi/X+U3mrelbIIiGvBjAFrU=
@@ -2929,6 +3803,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_replay.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			K1VEpjYOaxIPBRBBEk9U7azBjRY=
+			</data>
 			<key>hash2</key>
 			<data>
 			zFJm0vUNwTychB1wlkwMWHqZwXfloPzBWNL7j7hX9Vo=
@@ -2936,6 +3814,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_rewardAgain.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			p7ASUTYoSNls4wKSD5AvsodsuOI=
+			</data>
 			<key>hash2</key>
 			<data>
 			qUedmCSugGN92Txi77WW07Uh7mr2VM+YcKSF9rC0Ypo=
@@ -2943,6 +3825,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_reward_draw_arrow_up.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Bq+mSafy2pOiNaQq1+9r8BjyZ4g=
+			</data>
 			<key>hash2</key>
 			<data>
 			Wl7OjICupIfMoEXwgCIdY3e5ugYmJ0Ann5dqk3I/1ok=
@@ -2950,6 +3836,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_rewardbrowse_alertbox.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			W+14QPBMzHCyGyu99rQdw8avzXA=
+			</data>
 			<key>hash2</key>
 			<data>
 			7hW1keTrH3m5OLpJ/DdgxuV9Chgs0gvAYaEMviQtiPA=
@@ -2957,6 +3847,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_rewardbrowse_back_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			FNcCWLrTx8cn/EG8Io8dQVJAi1o=
+			</data>
 			<key>hash2</key>
 			<data>
 			wIjCANvDQjBY5OIdIKpOSaotH/5l1iMGB7tsawTVwjs=
@@ -2964,6 +3858,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_rewarded_arrows.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tIuZ44aNTgB9MwCJ5pm9JIs5jcQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			hPmfFmThSb1w/mWBoFXxR5Q1xVX3D51hLvGval8C2J4=
@@ -2971,6 +3869,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_shrinkScreen.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			GLWCIL/j56qlpI4JHLVXbzu6iKc=
+			</data>
 			<key>hash2</key>
 			<data>
 			wZF92FVhoI4ctyRwkXHRo6w4W7NVMfs2l6cwVWTNqDM=
@@ -2978,6 +3880,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_silenceAudio.aiff</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			v74jzRIcosmBtYPI2ZcLbyHgbog=
+			</data>
 			<key>hash2</key>
 			<data>
 			DWsomZiPM/47JpKBs9w/AAdB4pofnAkaiDL01VZGjDo=
@@ -2985,6 +3891,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_sliderDot.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			znTlxgBoNZrpuQYlUg836xAPQiM=
+			</data>
 			<key>hash2</key>
 			<data>
 			BOF2FVlNDr9s4PlPyYYcJgfvPGTmkxx7x/ZDEd1JGgg=
@@ -2992,6 +3902,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splashZoomOutClose.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Amkdt0znvHHfoEHaf0qSizvJeWU=
+			</data>
 			<key>hash2</key>
 			<data>
 			+/MSup8MqvcoMpcxaLbpw41Xr549lDIsZmMSsGNxRKc=
@@ -2999,6 +3913,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_shake2.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hoA0e2wt7aOtweb7TQGxRsnqwZM=
+			</data>
 			<key>hash2</key>
 			<data>
 			knG+KBdsd4KO1osdnLaO92Sg9/7tOw7uT7155dzcXC8=
@@ -3006,6 +3924,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_swipe_hand.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XiIEt1rlcWz3hB7of6knKCOWT40=
+			</data>
 			<key>hash2</key>
 			<data>
 			uKsOn6TYRMqgw36ARfodluuSL2qOM9Mn+l4970cI810=
@@ -3013,6 +3935,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_swipe_rain.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vuj98Pa35bdGf4D+99e3kDxYz5U=
+			</data>
 			<key>hash2</key>
 			<data>
 			uj55fqfVvXfwOb22e5L1HPolTtzi6Vw2uKKuvYMyTjk=
@@ -3020,6 +3946,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_upSwipe_hand.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HyNToHDrULNYeMjeOSoEYW0IV0M=
+			</data>
 			<key>hash2</key>
 			<data>
 			c9AjSD0PH1B6qT913LsRefmXwYCK8n5auwtHxtAyrh4=
@@ -3027,6 +3957,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_upSwipe_line.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			f8X8cx8UM9BzkEV7/cFfUhHiih4=
+			</data>
 			<key>hash2</key>
 			<data>
 			UZZ2xDbxKV2ijQbubb6hJCbYi0O7k9EeN9UzB8zDkxI=
@@ -3034,6 +3968,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_upSwipe_path.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			L9oriFPYYDb3hRgMV6O1jSTsKQo=
+			</data>
 			<key>hash2</key>
 			<data>
 			IkcEA6iw+I2XQwoC6B9oQbHiYyLPBdE73csK+B1FAuE=
@@ -3041,6 +3979,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_splash_upSwipe_ring.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1R94dJ+HouK88XXGjvleTpDZS38=
+			</data>
 			<key>hash2</key>
 			<data>
 			uThxAsp81Wd5SviMQYzhpw6jBzvVGymVhy7UT0+jarE=
@@ -3048,6 +3990,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_topShadow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fzhfpKpS+RBidSm+d0SzS3lgv1Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			n1Hk2xRN0MEyS7o0YPjsrNCaLRvG1PlJsbsBhi7zgN4=
@@ -3055,6 +4001,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_back.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LPtK+/OE0pRW7DJUhgJKmcEpvfQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			fD3FaAikMx6QgE5UZd2GeOfM461V6c514br/ej/PTJ8=
@@ -3062,6 +4012,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			QOLz4cdTa1ZzofxPkgUrDmM4yIg=
+			</data>
 			<key>hash2</key>
 			<data>
 			nID8zWVkp4QVI5URW+SBa0BRrdA1zKjUMJQB6+T2bgc=
@@ -3069,6 +4023,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lLSUXafTr3xfsOdtHVMExRmwZuo=
+			</data>
 			<key>hash2</key>
 			<data>
 			0NAMCoAnL8GRZKJN8nRNkBKycjfYj1JiVGgzHXrmmdQ=
@@ -3076,6 +4034,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_muted.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fWYO2B8UOwIQisCsQs1pIUcehOU=
+			</data>
 			<key>hash2</key>
 			<data>
 			2xy+F2xvN9DepESDdDRAXmTnN+e4M77mUH6HB7PT2Dw=
@@ -3083,6 +4045,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			pObkgtg8NAa2aPWPYLbJ4lez21c=
+			</data>
 			<key>hash2</key>
 			<data>
 			RrYrcNY55vzR363T3OSqmbp4rkMoeenB1GET3Gae0zI=
@@ -3090,6 +4056,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_ugen_unmuted.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1o8W2tR+1skyB8hTj5Om35KWIO8=
+			</data>
 			<key>hash2</key>
 			<data>
 			0DhqdJFPj2tGEFoPmSgPl2X8CDzf7xbcyda7bStv63I=
@@ -3097,6 +4067,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_unlock_go.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			MMgvylOsqF1cGuWBeaERwrSQuVk=
+			</data>
 			<key>hash2</key>
 			<data>
 			ZBfZ2HGyiLFjKX3a4qHKZNPdg02lB3M6UagU0kZ+Ql4=
@@ -3104,6 +4078,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_unlock_rectangle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0bkOal3ylMUPbifPIDKOZmrpyxM=
+			</data>
 			<key>hash2</key>
 			<data>
 			vehSAKbL+5kBMUC5xe4u397lj2TNbzGu+ZG70Vuk8I8=
@@ -3111,6 +4089,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_unlock_union.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1qu9Jjj1IGWWUDIIBYhFDdj6Blc=
+			</data>
 			<key>hash2</key>
 			<data>
 			CQbnMNI568YkYbzJsPWxDsx2pnnuZTMJxeH2TxfHOqU=
@@ -3118,6 +4100,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_video_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LO61GYVI83W0klUm5db2hxDXQSI=
+			</data>
 			<key>hash2</key>
 			<data>
 			dOyC2jTjCOiMtUAz6WmNNOyYj6DpdKCVh4ZbXG6bjHI=
@@ -3125,6 +4111,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_video_leftback.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9oghCH7GMdYFP2tADqMnOIxVpQ0=
+			</data>
 			<key>hash2</key>
 			<data>
 			JneDIjVPIOWFr/OMEWU1qpYnkGzdfl/GDkkPUsr1mqw=
@@ -3132,6 +4122,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_voice.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			IxbhfLlTMfeX6u8qxpMxJ63lSJk=
+			</data>
 			<key>hash2</key>
 			<data>
 			foNxtilai7puxVDUyWlILjJbPvgwDBuQ2nK7az2JIfY=
@@ -3139,6 +4133,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_voice_silent.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rr2gtYS/vlhr/LljCW2JSY44gRs=
+			</data>
 			<key>hash2</key>
 			<data>
 			lpvik+ikKILV/LFhcZgQePdQjVXiInPOB2X2HMtJYvw=
@@ -3146,6 +4144,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dJHTkkDNW07hTnOMH4QY+58lZBM=
+			</data>
 			<key>hash2</key>
 			<data>
 			gLEHotBTlYkoBBrHIG2MhkgiqxG7TlZZwWWg5y8PsZY=
@@ -3153,6 +4155,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_feedback.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			StF4YnhG9xUBwFf6T7BjJFUF2lE=
+			</data>
 			<key>hash2</key>
 			<data>
 			KaDYXzuOAeiWiFDp+xJPTextg/tdQlBmL/oZccxZeMk=
@@ -3160,6 +4166,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_goBack.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/0NdG9QUv9Ipuy+T6r8w3jXX2hs=
+			</data>
 			<key>hash2</key>
 			<data>
 			akaBYNs5rSAzHombEO9Xwj+7DLkDkp33pHVKb7C/VCA=
@@ -3167,6 +4177,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_goForward.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HgJfyDo3QEmbhFMFAGcVc5Ue/KM=
+			</data>
 			<key>hash2</key>
 			<data>
 			NeQZkAfMJNYFgORs2JZnr3Nh5QEWWeG94EF/oVC4he4=
@@ -3174,6 +4188,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_reload.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BBhlF+VxyxAUIfYvHMJCj7yco54=
+			</data>
 			<key>hash2</key>
 			<data>
 			t7rsq6VPk254kfvPFoj4MEu6drEkrdKZM6srzm9tQT8=
@@ -3181,6 +4199,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/bu_webView_safari.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			I835+EtFZkpGzBYh+95CNXZDF5o=
+			</data>
 			<key>hash2</key>
 			<data>
 			RAdtm4OJX8dyF32G41uncfOsp9zTwjgJrP/g15QNSCk=
@@ -3188,6 +4210,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/coin_countdown.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			D3iaWLhNTsXSeZcf+OtKkagK9k4=
+			</data>
 			<key>hash2</key>
 			<data>
 			VfHYfE2JgzRZ0tJAACKKWPSRlOLOJKP8YcO/+Z9KuRo=
@@ -3195,6 +4221,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/csj_clear_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9OB9o/+Ksa6jPPlqIviVzMcEp+g=
+			</data>
 			<key>hash2</key>
 			<data>
 			9HBOvcnBlNjKXy/Lbs1KfP0t8c0M9vTu21+hru8QNiY=
@@ -3202,6 +4232,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/csj_reward_again_gift.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9EuzYxmBNUB2Z9P3KfLiF2HHcR8=
+			</data>
 			<key>hash2</key>
 			<data>
 			2xlb1cSKsR4ITjJd0eAmoA2cog0PuhlVtyXE38lDW7A=
@@ -3209,6 +4243,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/en.lproj/BULanguage.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KkAM5BztK5NH0ALxQ0kYooBVQfQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			Nzz+FmvKPhB8yl8qW+hbiBGzmzQ5V+PtVXxBU5Iurt4=
@@ -3218,6 +4256,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/heart_beat.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BYy0J7+EmI+Ws9wp1Q8LQ2XUGOY=
+			</data>
 			<key>hash2</key>
 			<data>
 			lG0WlJ0MNn9g6gLsFd1ed8gzepkQn5iPzzAuULTcOKA=
@@ -3225,6 +4267,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/image_assets.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/5uVpY+9lZYxdf8asLfRkwicqcM=
+			</data>
 			<key>hash2</key>
 			<data>
 			fEFQMUuHScRxgdE9MaLc2W2aqqdyFA1fWRuiSSsotG4=
@@ -3232,6 +4278,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/shake_phone.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			C33gzoljYSCSNbpr4AKagxS76U4=
+			</data>
 			<key>hash2</key>
 			<data>
 			OqFcjBWA2dEyPZK5a8X8dE5DNdVmJwJeVq9sCqXcrPk=
@@ -3239,6 +4289,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/shake_phone.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Wol6iaU/9+2YghcN4f+ZstnShyY=
+			</data>
 			<key>hash2</key>
 			<data>
 			lBpw2zZ8TInVSN+pGyMHkiO02D0PzKW+l0YFw4tLSs4=
@@ -3246,6 +4300,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/shake_text.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WIe+NmVzSPqvSk+RUi2ZL1YwTCg=
+			</data>
 			<key>hash2</key>
 			<data>
 			iAeFR9JNzd/BKQ3N7VVPj9CP+iD1fZWB0DqrBrVbrbo=
@@ -3253,6 +4311,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/splash_arrow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			165RHyc7mlXNfeH+rwxfHBPTUXk=
+			</data>
 			<key>hash2</key>
 			<data>
 			NDm7us+nV2mBgVPTj8BE4fKDs5NMrQGVjth7NZ09rXg=
@@ -3260,6 +4322,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/splash_hand.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			sIX7TfLlsv4Ap5Eb1AWvoNT5Bf8=
+			</data>
 			<key>hash2</key>
 			<data>
 			4xwMUO69TlzwlkcoZM+09ChXasBC4++yTAZ0aBINPik=
@@ -3267,6 +4333,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/splash_shake.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rgULCXxAXCKmYrL5dDbCDjaofAQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			2y7KSu9oAOgR7XmfveCvldxF/PyhK6FSGvVyQZsX7sk=
@@ -3274,6 +4344,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/swipeUpDown.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			8+N4E94K7VmgVApcq1wccHucPJ0=
+			</data>
 			<key>hash2</key>
 			<data>
 			utpXzNsIBZ1xT+LDxQHwy+OijMrtk1coZvTjXuqMphg=
@@ -3281,6 +4355,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/swipe_right.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/x2F9MWiy6/fCeay2vmc+OlivfM=
+			</data>
 			<key>hash2</key>
 			<data>
 			PO/yTJMMF1QLFPNTwlyBnSD/K/B8WRtgb2gFUJ7JXdE=
@@ -3288,6 +4366,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/swipe_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/+CylFZYT1rdC3KfW0F5CYmRJNM=
+			</data>
 			<key>hash2</key>
 			<data>
 			oHpJyCxoRMri+zoJl3Y/P6GZ6Y+IyqSyxP+/0Lz+s/8=
@@ -3295,6 +4377,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/twist_multi_angle.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			h6RnnQNTHAn/W+WmMSzPYNWgHTc=
+			</data>
 			<key>hash2</key>
 			<data>
 			32P5wHuBd4T5J4kEHQ7GnHrUoFdeQIl7ViYY+2eR2wE=
@@ -3302,13 +4388,21 @@
 		</dict>
 		<key>CSJAdSDK.bundle/version.txt</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			T2ei7wHYCtSxGrsGacH/OwOtM+o=
+			</data>
 			<key>hash2</key>
 			<data>
-			ZdY0cBy7QFgKNxcMfIaZo+PQWThmKzSjMoJH/WI48lI=
+			6JZjDnvdklsOtkmf8aurhyr0PZ4LDbOixxdXl9Z0Fow=
 			</data>
 		</dict>
 		<key>CSJAdSDK.bundle/zh-Hans.lproj/BULanguage.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PzbnezRb7iR+KgXasyjqG5+Nix0=
+			</data>
 			<key>hash2</key>
 			<data>
 			eV3srF8drmUnFeXm/dlxS+lHN3sd2ZPHO3mCSSmcVK8=
@@ -3318,6 +4412,10 @@
 		</dict>
 		<key>CSJAdSDK.bundle/zh-Hant.lproj/BULanguage.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			X56OC5weccnZ3Ul2zuAFygjU+aU=
+			</data>
 			<key>hash2</key>
 			<data>
 			V4ADJcRupt14x+URlvpYwsZHKHZAU+H61D5hOPGbVWo=
@@ -3325,15 +4423,45 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>GoogleMobileAdsResources.bundle/Info.plist</key>
+		<key>FBAudienceNetwork.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1AaW9eUsyC1dSRqRToQ9bZLJBbU=
+			</data>
 			<key>hash2</key>
 			<data>
-			TZ2FJASOouT+tAIPn9QYv1ElrVdCEKbZAj8FVkd9A2k=
+			gJ8qjy02y+TSZ7UvsHOKWZFfMAPwr3qA0vbEok9w6XE=
+			</data>
+		</dict>
+		<key>FBAudienceNetwork.bundle/PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			/IoNSvpjCTLQociq6B9xAKSP5JU=
+			</data>
+			<key>hash2</key>
+			<data>
+			uNoQPhS2jLhZ8mPCOzVTVxgIljmsBkk0EtXDAuPX4Zc=
+			</data>
+		</dict>
+		<key>GoogleMobileAdsResources.bundle/Info.plist</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			xWu1dZR2asBxf5jABzeYwECgRMY=
+			</data>
+			<key>hash2</key>
+			<data>
+			A6VI3wGbkEoZ6vmRIVKTUKPM+Xd9lqV1D65wV+G4ieg=
 			</data>
 		</dict>
 		<key>GoogleMobileAdsResources.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VWCA3MeaiPMoOAS1uOteTSLX8js=
+			</data>
 			<key>hash2</key>
 			<data>
 			afsRJYL8I/wGxjXJYdJio/e0tWVNKEeHSR3jAA2t+dI=
@@ -3341,20 +4469,32 @@
 		</dict>
 		<key>Headers/ADP-Swift.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uFQUk66YvT0/wcndBOaykPaTLx8=
+			</data>
 			<key>hash2</key>
 			<data>
-			/fV5ZZXUr0xUDZatCQBy+BErA+HLr0dTkMRxQ4QAvNI=
+			SOvyu8XbApUDgCrDT7buzSJDvtPM6jIa1HLB9b7aULs=
 			</data>
 		</dict>
 		<key>Headers/ADP.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/TP60bPQVnZurv6IJS46yjWllNE=
+			</data>
 			<key>hash2</key>
 			<data>
-			xZjy4lcRQWuJtWz5tF9iaLWWr+NDvZh0p/BkF95yVpA=
+			yLa32lw23CUYU7sKmWr68pKrRx8MGcozHl3XEranOiE=
 			</data>
 		</dict>
 		<key>Headers/ADPBannerView.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			FOeHFinTbYVSeNIEKcTtTjdFCAk=
+			</data>
 			<key>hash2</key>
 			<data>
 			8Sgw118kvL5G9UYzDKQrO9bu1HFMY27nICzvmSE2M38=
@@ -3362,6 +4502,10 @@
 		</dict>
 		<key>Headers/ADPConfig.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YI3ZmYgfNIEg+8NPt7Kew/nOoog=
+			</data>
 			<key>hash2</key>
 			<data>
 			WU7i1sKIguNEXMGNkdQbnyQdcePBp3Z07+SbTaizeSg=
@@ -3369,6 +4513,10 @@
 		</dict>
 		<key>Headers/ADPContentCallBackProtocol.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1hrFoGNFzvd3/5FqFfH/Ma5CfdU=
+			</data>
 			<key>hash2</key>
 			<data>
 			PYfJ1+ks98tN9/ekls9XKrV5mHWcbNiA7DIWEo8SoJA=
@@ -3376,6 +4524,10 @@
 		</dict>
 		<key>Headers/ADPContentDelegate.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			QBvo//38+Ymy1VZY93KUU2tpxhY=
+			</data>
 			<key>hash2</key>
 			<data>
 			Ug/RTb0+8vSej80YWxqbT+DJmMc72qu+1DosLhZObmY=
@@ -3383,6 +4535,10 @@
 		</dict>
 		<key>Headers/ADPContentHorizontalVideoFeed.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Odzvv6fWQYmudAyXbceoNcta09I=
+			</data>
 			<key>hash2</key>
 			<data>
 			c1NIiNOf4CEoY23aFz5RWSDb1Lfm1fMhTmz0H5CoQYs=
@@ -3390,6 +4546,10 @@
 		</dict>
 		<key>Headers/ADPContentTextFeed.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			TvDEopPP3Qu/qWnYcvg1lZNU3uY=
+			</data>
 			<key>hash2</key>
 			<data>
 			r/U7WTWAyU9j5sI1QgLwMYNV0LhS7HBst8ImgWPYEwk=
@@ -3397,6 +4557,10 @@
 		</dict>
 		<key>Headers/ADPContentVideoFeed.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fZNYQ2zg54zM8ZhQnmhS1g2BKww=
+			</data>
 			<key>hash2</key>
 			<data>
 			FYvBxqdzoNCy/8ZItYaexDatdrLThIM2cMqNx1UR6/A=
@@ -3404,6 +4568,10 @@
 		</dict>
 		<key>Headers/ADPFeedAd.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			eiqGz7L5VkM4Wf2pLXdOW3JCNBs=
+			</data>
 			<key>hash2</key>
 			<data>
 			SOMbBkwJpk2Civ50NeoHGibH8X0gOIQGIade9yzNInc=
@@ -3411,6 +4579,10 @@
 		</dict>
 		<key>Headers/ADPFeedAdView.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kQv5QfP4ALLr7xo5DSI/27HRW0s=
+			</data>
 			<key>hash2</key>
 			<data>
 			eDqrG8f9NMkSoKol2hEM3OhPFs+YNHa9xkLOmUQAYLs=
@@ -3418,6 +4590,10 @@
 		</dict>
 		<key>Headers/ADPFeedEvent.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kt2A86Ikk+fLl3KB1DqieR8EfgU=
+			</data>
 			<key>hash2</key>
 			<data>
 			aW46E9L3o9d80BfDe0OrrjHT1pvlXheKjUGaKBS8H7Q=
@@ -3425,6 +4601,10 @@
 		</dict>
 		<key>Headers/ADPGameSDK.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			86L2LwGBzptqZ9U+d/MPnvFfLT8=
+			</data>
 			<key>hash2</key>
 			<data>
 			UIGEkSV/JMyQ15+kuomt3gTWapiRg9d7zVqvWYwuCT0=
@@ -3432,6 +4612,10 @@
 		</dict>
 		<key>Headers/ADPGameViewController.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+7kKw1ZYmqdMHqUGMxsRI6Njgxw=
+			</data>
 			<key>hash2</key>
 			<data>
 			aKCXypJt84GEatJTtx7OMF8SMbnbgfdDJueqIUHNvmc=
@@ -3439,13 +4623,21 @@
 		</dict>
 		<key>Headers/ADPHead.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			L6ppjMwOEJ+izaT2XLD6aIvhhtg=
+			</data>
 			<key>hash2</key>
 			<data>
-			uero5TeHe3VYQGMPqOQ9ov7xKCvwQHVd+mtQkhk5sSE=
+			04gsxAyLWnOVpELFsr/IxKZb1Opmbb/55i5CFAySPg8=
 			</data>
 		</dict>
 		<key>Headers/ADPHorizontalFeedCallBackProtocol.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9AnMyp7kawyJnJdwd/3edtjygK4=
+			</data>
 			<key>hash2</key>
 			<data>
 			qPYgq2NuN6QH2e0eO9CcEiziyqvgRQdEaousOdTwQXI=
@@ -3453,6 +4645,10 @@
 		</dict>
 		<key>Headers/ADPImageTextDetailDelegate.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LVhY6NawGyHL1XVepEI2ebXeTx4=
+			</data>
 			<key>hash2</key>
 			<data>
 			/qAXwnnVjIVfj75UxPPcqgHHlN9lGUvVm226UIP8oQ4=
@@ -3460,6 +4656,10 @@
 		</dict>
 		<key>Headers/ADPInterstitialAd.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Tbl58c+eMycdaPbuirQ/j/Gqj6w=
+			</data>
 			<key>hash2</key>
 			<data>
 			ZLaUIvv8n2Kq6G/wxHVsz/bVkn8kvRb+mmzbVlP5M6Q=
@@ -3467,6 +4667,10 @@
 		</dict>
 		<key>Headers/ADPRequestError.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			j5wNVmeoqNdo1Ew6iiDJdpkg/Os=
+			</data>
 			<key>hash2</key>
 			<data>
 			czm7Peko6Auu491cLVypHYXD/sbee0MW5e6l6U1qW5k=
@@ -3474,6 +4678,10 @@
 		</dict>
 		<key>Headers/ADPRewardedAd.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			guUhtl7HQPA7U0t1u1HlGiMxtaU=
+			</data>
 			<key>hash2</key>
 			<data>
 			zCIFHqxOW9vgsK9m6iw8QZnGIyEK2kYL/g2fj88FAms=
@@ -3481,6 +4689,10 @@
 		</dict>
 		<key>Headers/ADPSplash.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Peny76LmNPfgrKUjWxypwdiR1AE=
+			</data>
 			<key>hash2</key>
 			<data>
 			o1riHgBREei2YYj3p6Fo/+y6t4e2V5aZxtXLck6JGcY=
@@ -3488,6 +4700,10 @@
 		</dict>
 		<key>Headers/UGADTTemplateView.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XkZXD3Qi6Po5ZZA5M/uwdgDGROE=
+			</data>
 			<key>hash2</key>
 			<data>
 			/UTNIlVHgolzKWAIBGabx3ac4yE7gk725ea8tLGM3TI=
@@ -3495,76 +4711,340 @@
 		</dict>
 		<key>IronSourceAdQualityPrivacyInfo.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			3c9JADt1SQHaEX8HvQXAQ9/1LpE=
+			</data>
 			<key>hash2</key>
 			<data>
-			wRLeCUE6i5wpIOY2g53rE2h3J1XXG7Z0x0kh2WsUDCI=
+			L49Nnndm/r4xehkI1oMkCZC3cfWWL0/21kBncRV7s/Y=
 			</data>
 		</dict>
 		<key>IronSourceAdQualityPrivacyInfo.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/SNjVCT8v1j4yttGDTHOYLpeoPk=
+			</data>
 			<key>hash2</key>
 			<data>
-			r2z7AqVxBGjN8OndNxmPkrvnp5Bc0eybVPrs5UKShZ8=
+			2JyZgB+VjX6YdU2JmNrhOEg7D02AlPT5jrX3LLVlK8M=
 			</data>
 		</dict>
-		<key>MTGSDK.bundle/Info.plist</key>
+		<key>MTGResources.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Vh/qPdsd8QAK2/2hChEyTnhU2f8=
+			</data>
 			<key>hash2</key>
 			<data>
-			M1o1Nm9hmPpkp18ZPNSoqAlYHN0uA6P7t+65swsjJ0E=
+			FIIBSf/UuoRrh8RsklQq39lbNBzG0CwxQZabF0dNvBM=
 			</data>
 		</dict>
-		<key>MTGSDK.bundle/PrivacyInfo.xcprivacy</key>
+		<key>MTGResources.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7pb/tiRb/KGE5KXo5P2+XBbJDLs=
+			</data>
 			<key>hash2</key>
 			<data>
 			NBdLMoqFX7Ov/mII2GrezPd6ClAP70i6z2JRWl/xxEg=
 			</data>
 		</dict>
-		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
+		<key>MTGResources.bundle/template/banner_default/FeebbackItem</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
 			<key>hash2</key>
 			<data>
-			j5LPpmg/IzLXELkT/JgRon4m4XmFljjV6yG6WqTSbGs=
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/banner_default/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			YOKGTEuKSEq9rEoHKSxwxsG1GGM=
+			</data>
+			<key>hash2</key>
+			<data>
+			lMh61ayetBOVQtaw6kY7xMBqq7iSkz2KHrSKpLS/80w=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/big201/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			vT89sE8fp+jOVmnVOD4RMltW/nE=
+			</data>
+			<key>hash2</key>
+			<data>
+			OGNOSZcZLzG3k/bLc2mXEsUoyCnaj6P+UnSpYc9w2g0=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/customWebview/FeebbackItem</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/customWebview/MoreOffer</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			jJY4iqhIHujkVNd63TppUoO04f8=
+			</data>
+			<key>hash2</key>
+			<data>
+			MpQxcAXyTBmd48tBVLuLEhkbay3oXUBSMjLGTqaqclA=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/customWebview/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			aQxnlwfLyesy54Ae0ScZzUpBt1g=
+			</data>
+			<key>hash2</key>
+			<data>
+			NqcU7Ic/og9IWWXXOT12X2XVaiRLK3azLO+QIrz2yHg=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ec404/FeebbackItem</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ec404/MoreOffer</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			jJY4iqhIHujkVNd63TppUoO04f8=
+			</data>
+			<key>hash2</key>
+			<data>
+			MpQxcAXyTBmd48tBVLuLEhkbay3oXUBSMjLGTqaqclA=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ec404/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			gvGmaLHqrUXSTCWPHc/RUJBbbso=
+			</data>
+			<key>hash2</key>
+			<data>
+			Rozm7yXkixAr8lMSoDKR/vHmaJNXDIcdwFS9Ug6CxGw=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ecPlayable/FeebbackItem</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ecPlayable/MoreOffer</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			jJY4iqhIHujkVNd63TppUoO04f8=
+			</data>
+			<key>hash2</key>
+			<data>
+			MpQxcAXyTBmd48tBVLuLEhkbay3oXUBSMjLGTqaqclA=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/ecPlayable/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			++zqRnT4H/8fcxeQ5REJNqvGJ2A=
+			</data>
+			<key>hash2</key>
+			<data>
+			h834w61I91nOfx6Uu6mzcCWXNrsYAXA2squDML4rWlM=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/metadata.plist</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			DuRckGiMtmbvOnSd7SvszkHNnsI=
+			</data>
+			<key>hash2</key>
+			<data>
+			3z5YjyHClDxJ0lIuNIWYCo1SjlVUpvWeTWabQkcaAQg=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/mtg_uikit/AdChoice</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			wVsHB1TfRV7QtfbKiMIpzT4E1qE=
+			</data>
+			<key>hash2</key>
+			<data>
+			wh4I/dkHyp+bX2aJ6XLVqEVZsx3BcH3s1GxCcU+2O4c=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/mtg_uikit/FeebbackItem</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/mtg_uikit/Feedback</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			2wKVL13pf2oy3SZ0RGWPOrnugz0=
+			</data>
+			<key>hash2</key>
+			<data>
+			iwppRf1Cpih0ezRGIiiDFVkW6j7iFcGQgTZtnRFiAWc=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/native_default/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Hw2Q0lDHfjFT9UXEFQTIyWtZTxU=
+			</data>
+			<key>hash2</key>
+			<data>
+			LhKVY4nrl9Yvam558lsEa5tMXHzADoPzeGck3fl1h8M=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/video904/FeebbackItem</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			d/DkvYdTqAPzQSsd69nFgKqnH3Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			saw6/n6LhTlvDGUd8aP0uvfQdVzYMzlcEooDKa8wUW8=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/video904/MoreOffer</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			jJY4iqhIHujkVNd63TppUoO04f8=
+			</data>
+			<key>hash2</key>
+			<data>
+			MpQxcAXyTBmd48tBVLuLEhkbay3oXUBSMjLGTqaqclA=
+			</data>
+		</dict>
+		<key>MTGResources.bundle/template/video904/Root</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			T7GwkrBEyb6v4aqhbTubjlcHJQY=
+			</data>
+			<key>hash2</key>
+			<data>
+			M8qWt9VVnB/t3nRT6D8FsK57qIc0DKYIPL6NBCwlVwE=
+			</data>
+		</dict>
+		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			YRhe/bqNArWYLuIEz3gnRqNJ6PE=
+			</data>
+			<key>hash2</key>
+			<data>
+			Q16PrvHzG9kvyAantFcsR14X+v1CgXfnzgTAh1Ml7Zc=
 			</data>
 		</dict>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UkbBpHDu16ZHY550pUZqSzCx6ZU=
+			</data>
 			<key>hash2</key>
 			<data>
-			eOHJtWzVy2f9qWLdayI1E1rdHrotFVECNHdju0MDHew=
+			sKS1pCa/r2m+c8l1ZmcMznSEUuXT5VKsbiSlhqHBsjk=
 			</data>
 		</dict>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			N7IoVSxyUHtHd2Jjhi7GdwrZCCg=
+			</data>
 			<key>hash2</key>
 			<data>
-			VCJxk+9PkUpiFYJXCBEKNruKaBFHTqmpLCXIuk9SWHQ=
+			xN/d8S6QlQsHtcubOoXMIwsA0MmgPVhsG9hdIVULLDk=
 			</data>
 		</dict>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UkbBpHDu16ZHY550pUZqSzCx6ZU=
+			</data>
 			<key>hash2</key>
 			<data>
-			eOHJtWzVy2f9qWLdayI1E1rdHrotFVECNHdju0MDHew=
+			sKS1pCa/r2m+c8l1ZmcMznSEUuXT5VKsbiSlhqHBsjk=
 			</data>
 		</dict>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zt/nhGL9KhuBpM+G23PUJlDfZ9s=
+			</data>
 			<key>hash2</key>
 			<data>
-			eW5f6DnWQvbL9WHq6VnicHNhr7sL4iv/kqBw1OC44hQ=
+			n3AaRiGNdsLk7bUmR1f6KzwUuCXxcarO5jXGShRlFi8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			G/X56YNDQEYK9oCGJpx7DYfT9zI=
+			</data>
 			<key>hash2</key>
 			<data>
-			P0mwsUT6z0H8/G3SsbbnEyg/ZrCODtzYprKQFdARo90=
+			UB5YkUxjOjoMqW3Y7Xw1n5reCreizSqwPifZWoCl1us=
 			</data>
 		</dict>
 		<key>OctAdSDK.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cuE8jUTxhfKKSItfvx9hmFBXilE=
+			</data>
 			<key>hash2</key>
 			<data>
 			uHk5zkCosToQt/SQgNpAy9NSgds4Aa2wfGn9zv2oGZg=
@@ -3572,6 +5052,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PFHYbs0V3eUFDWQyYQcwEetuqEk=
+			</data>
 			<key>hash2</key>
 			<data>
 			A7LHCDOjMaKx79Ef8WjtAqjq39Xn0fvzDuzHUJpK6kc=
@@ -3579,6 +5063,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YuGtBdjU2KbTol37O+pPk4uSKcU=
+			</data>
 			<key>hash2</key>
 			<data>
 			UpxOB/wG73kXXMbv91LDDB1ZkLgYxLla/gYHRIE4x3g=
@@ -3586,6 +5074,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/_CodeSignature/CodeRequirements</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UFQw9MItbBDBywMrtsf5aOAqZR8=
+			</data>
 			<key>hash2</key>
 			<data>
 			Idwc07w0dwxyfp4LfYsPR2ApQXyF7r4FcvQ/x82z8SY=
@@ -3593,6 +5085,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/_CodeSignature/CodeRequirements-1</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YDajS+VexNJH1Ye1TPGezhYlnNQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			3aVUfGiAQs4MaiKCHDoCsGZkibSJ+4sGh3MhgYCjoi0=
@@ -3600,6 +5096,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/_CodeSignature/CodeResources</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LCRJbxYdJwwNi4cKywasOOcjv/I=
+			</data>
 			<key>hash2</key>
 			<data>
 			mSuAAmd7twZr2StmdViVW3Tq+i1lbxxxoQQ3sgoXSS0=
@@ -3607,6 +5107,10 @@
 		</dict>
 		<key>OctAdSDK.bundle/_CodeSignature/CodeSignature</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6eo+HBffK+NHpNIsSLInRCoeRiY=
+			</data>
 			<key>hash2</key>
 			<data>
 			CsfhymiRy34QQWq/QZWK3axbp/PwFQHerQmJyTZ488Y=
@@ -3614,6 +5118,10 @@
 		</dict>
 		<key>OctCore.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1x5ZXQKRf6CG/3CnUuHbSVRyO84=
+			</data>
 			<key>hash2</key>
 			<data>
 			35N7G8PwVhS8oakZd1yXDytdWRLAsBhxVbbHXGv+kLo=
@@ -3621,6 +5129,10 @@
 		</dict>
 		<key>OctCore.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zUHyXw38WAU/pysNeGJjFf3HAeg=
+			</data>
 			<key>hash2</key>
 			<data>
 			qzQ391bHS8TE3RZMNuIx+10qtShT0HLgWgW/cPikMQQ=
@@ -3628,6 +5140,10 @@
 		</dict>
 		<key>OctCore.bundle/_CodeSignature/CodeRequirements</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0gXRk9ik9Vd22XgFPdW2z1DEWf4=
+			</data>
 			<key>hash2</key>
 			<data>
 			vvZQX9eqhZLJBOCpcF0o2fXgmT4DTH34g/Bgnqz10SU=
@@ -3635,6 +5151,10 @@
 		</dict>
 		<key>OctCore.bundle/_CodeSignature/CodeRequirements-1</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			jSBlJjuhlk0iHk4Yqcn+6KsOrEk=
+			</data>
 			<key>hash2</key>
 			<data>
 			QQjBgBIGidyXZbous77VFm2KiW9A6iADMxq6II6KYXM=
@@ -3642,6 +5162,10 @@
 		</dict>
 		<key>OctCore.bundle/_CodeSignature/CodeResources</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xgBal0/D6hGXooGkV//S6g/OKbU=
+			</data>
 			<key>hash2</key>
 			<data>
 			MUCjAsVCuz1V0M9bBb0laTIJfATU6YcoVSWPn4JUxcU=
@@ -3649,13 +5173,32 @@
 		</dict>
 		<key>OctCore.bundle/_CodeSignature/CodeSignature</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Xz1idCw7pNgBcIWyZJR8+Hj/7/c=
+			</data>
 			<key>hash2</key>
 			<data>
 			EpfkRxzQOjwUmrzfM9rIKm4ZqcdA4WLFSA+YaFAfhYk=
 			</data>
 		</dict>
+		<key>OctCore.bundle/baidu_pan.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			JfzIEWqt0LMIs6JusWRWxrZ44BI=
+			</data>
+			<key>hash2</key>
+			<data>
+			U0YTD/EHl23chB479zVCmLosshTii60dx6nmjyg2aHU=
+			</data>
+		</dict>
 		<key>OctCore.bundle/icon_alert_click.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OjQdT27kgbixnmYbN8GWB38sFPM=
+			</data>
 			<key>hash2</key>
 			<data>
 			AIoIpQCQZ9PnFwTB8NBOPTK9O6w4J8h3Tf59/LIeQqE=
@@ -3663,20 +5206,21 @@
 		</dict>
 		<key>OctCore.bundle/icon_alert_finger.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fzgEpq61Ck/FKJOswJIYB1mjdWo=
+			</data>
 			<key>hash2</key>
 			<data>
 			aRuxai7k5Q2sHBUy4y2rwCrxxmYeAxFQt0cxVOkZRy0=
 			</data>
 		</dict>
-		<key>OctCore.bundle/icon_alert_logo.png</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			V7+nFkCvivF+oSZaejaLC9US4Ga0Mo1cx30THWV/R10=
-			</data>
-		</dict>
 		<key>OctCore.bundle/oct_rotate_01.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+frDPCeSIke4gsW1QYEeB/wowdQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			uLR1JUd5W8/BznF/emLwbzCXbTxkJg31FxRKwcyi4ww=
@@ -3684,6 +5228,10 @@
 		</dict>
 		<key>OctCore.bundle/oct_rotate_02.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ODSAnwLljjqFTZ1UqwOjAwZWpVc=
+			</data>
 			<key>hash2</key>
 			<data>
 			v2/8CPzRCQWVSaoaRga+At9FlLh+dwcv27diiOtpH84=
@@ -3691,6 +5239,10 @@
 		</dict>
 		<key>OctCore.bundle/oct_rotate_03.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yOK1FjmPYtzffVj+DLc+jC7DQnc=
+			</data>
 			<key>hash2</key>
 			<data>
 			L3+VhQMQT3E8fv8HO4pDI/hu6xCTsnJS8SxrnabsS0Y=
@@ -3698,6 +5250,10 @@
 		</dict>
 		<key>OctCore.bundle/oct_rotate_04.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			nu/qt2FmlSxlEQL9AwiL1vuv2Ho=
+			</data>
 			<key>hash2</key>
 			<data>
 			yzQrHQmdnQkcQDfJ6LO0vtINaTamuYCdl1c47SwLYB0=
@@ -3705,13 +5261,21 @@
 		</dict>
 		<key>OctCore.bundle/octlogo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BK97CrjaB04Zwi3Swys4vM4xdqY=
+			</data>
 			<key>hash2</key>
 			<data>
-			aPGTYQgn/Btf3P4ELr+bycSVAkk1FhYkXXJTFaAKPLs=
+			B00CMW9+u1G5MTTpfkaECe9vXYIlTQYyhlo4ymBzPCM=
 			</data>
 		</dict>
 		<key>OctCore.bundle/remdad.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yXw+FeK8qnpWkG2fqY3SNoUMDXQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			qCtIgoW/cLa7R+5NjQshhA1Q+1INYR9K+uNofFJOcEA=
@@ -3719,41 +5283,65 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400001562.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kw52QrHBdA/rdnnSfbzzrh+LoQ8=
+			</data>
 			<key>hash2</key>
 			<data>
-			f68CEAO4tvsmN3NZWzC0Ib83xLJpSUIn5+oSyN1LwdE=
+			ashoFf8mElk/zat1dfi94hAeq0subcrQLIRw4x9P6Jo=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400001924.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			mbhftt5EhqvaoE9vWLyxyq1OcdQ=
+			</data>
 			<key>hash2</key>
 			<data>
-			A9Ps9asMrXInRKfssbkWMFGevv98ZMKOW02rDJt4gnE=
+			vQ+mqUtpeAYGo/GOeFbHlbikl5JfJ8t32ue8Gf4xUbI=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400001965.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			8a3U+V+2zHkhNboUayGyA6XGUD8=
+			</data>
 			<key>hash2</key>
 			<data>
-			kKIbMHkFu17qwy2hzkg8nDzjPRz9tUC+2IkA545nG90=
+			xku2W6M9lDz8/2hdgdK4qO1J8i6kgeT9Y4Ku88E3J9Y=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400002028.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LufwXYq0l95pb8+ur1CCsfWfu7U=
+			</data>
 			<key>hash2</key>
 			<data>
-			uJxuONxKGNf1GVsTqZyVRbFNFfNQQc+ZYX/ukZuHxss=
+			NalL3t+HdgLbyCRndlt1lSs8bKx66Gja+pBdl5NGOZg=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400002029.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+cGarwyFAbGez2wrNfxweMoS5Eg=
+			</data>
 			<key>hash2</key>
 			<data>
-			pBbrcjYxcEpVO1uhQT/wduzSPNNj5xUz1y8L0dSHDeY=
+			t9ONGnpF+sl7Dwj1uw4hEt2UBf5NTakD5a5RC0neA24=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400007896.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			fAPLnYiX95ptTcM1oOSf+61M/fo=
+			</data>
 			<key>hash2</key>
 			<data>
 			7FRejQA6EO6xM7/Vq8odwaL+zYMFOLQG6UvksqPk+Dg=
@@ -3761,6 +5349,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007913.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5q86CJE9HpjQQ9Ukbb9WPcxUxi0=
+			</data>
 			<key>hash2</key>
 			<data>
 			W9xXJWyecKwR527OgT2PElwBZBd+Rp3lxqSPV/sC24M=
@@ -3768,6 +5360,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007914.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			C9na1jUPC9lfttfQ+c3/zIvM5lg=
+			</data>
 			<key>hash2</key>
 			<data>
 			x2meWrRsMaW574Tibh34fB8SAF9A+EeFw86wIzrwcRU=
@@ -3775,6 +5371,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007918.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ps6UK8x6zr8lwb5lndr89EZcL5M=
+			</data>
 			<key>hash2</key>
 			<data>
 			kXeu/VRr7KpBcWD+80yGalGaEHINNAzNc4Bi2j1XKEU=
@@ -3782,6 +5382,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007923.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			wszSaxcAh8+sfbw5X7r35sGzsrI=
+			</data>
 			<key>hash2</key>
 			<data>
 			P3wuO4W9SIp/mzbPC8yQDURE4nPXgdjKJ6K7feI1MPM=
@@ -3789,6 +5393,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007941.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			QNNyKQTwHu2w7V229uebCNdtzPs=
+			</data>
 			<key>hash2</key>
 			<data>
 			hmV93IfMO9AQfrKUH0jTC5bLw6p5ffOTmXSekJKQrYI=
@@ -3796,6 +5404,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/400007999.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+uUTZq6R6wiVpauUJPZsrcwZo9E=
+			</data>
 			<key>hash2</key>
 			<data>
 			0ZvzpkSC5n0z7SrSS0dUbe3kBtAf5xhsghbnF2Lw5sw=
@@ -3803,6 +5415,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/Assets.car</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7p9aS9xmPIWM7ssl5k8EXmPauIU=
+			</data>
 			<key>hash2</key>
 			<data>
 			A7tCMFqJuVHlyvL0gGM8FrHLvcWyxNVk+DlsoXLy6dY=
@@ -3810,13 +5426,21 @@
 		</dict>
 		<key>PAGAdSDK.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			GT+IOF6lujo/fyhKO49I53jxu2U=
+			</data>
 			<key>hash2</key>
 			<data>
-			4rNQ9FGUzUTIOXGrt3tN7g98i/2kSGYeNnJWVRQj+bo=
+			tIJ9p7TTGJVc+M8CINVovVF0B0cnmCauLlaMHATegyY=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/9EtcEGxvliJS6WqSyAMGN1TBwE=
+			</data>
 			<key>hash2</key>
 			<data>
 			y5cXDuafZAHCK9CZXFBYYkEI7u+LZGwDEwlq24JR8ik=
@@ -3824,6 +5448,10 @@
 		</dict>
 		<key>PAGAdSDK.bundle/omsdk-v1.js</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WX9bWVBNl+h/NW1bQTdx+psJVyU=
+			</data>
 			<key>hash2</key>
 			<data>
 			Hlaaa4S6qm4V7fKq/DHH3FhORcQgKZ+hqniOO4ptmHc=
@@ -3831,13 +5459,21 @@
 		</dict>
 		<key>PAGAdSDK.bundle/version.txt</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			RxzWhspmbBj8p3+HmTaecGDeIUg=
+			</data>
 			<key>hash2</key>
 			<data>
-			buunrTiGpl3O8AGGyR+dRjIcCqT5whn+ntiTRRHdrAM=
+			eDzjgxp8J0+sa9UN5umsdWVtBiZoEDCw0qfYUMKc/lM=
 			</data>
 		</dict>
 		<key>SimpleCustomNativeAdView.nib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lMkXy7352McNwPMXefemVz+BLSg=
+			</data>
 			<key>hash2</key>
 			<data>
 			IRM/oAJyRbU994OJBarneZS06SDnNWOV7H9LgpYluak=
@@ -3845,6 +5481,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/RedPacket.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6vemT1a82w+/oyue0YwN4yL8OAU=
+			</data>
 			<key>hash2</key>
 			<data>
 			QHKAyytAq7Y91aaXNtVcC05RFuyGYtCMA/QiTXtwKqo=
@@ -3852,27 +5492,43 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/arrow_one.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7ZOQ5/jInTDQOszQy/L5aIVhYxA=
+			</data>
 			<key>hash2</key>
 			<data>
-			bfM2PEke4xn5wnenlZRfpfW5ql9MBmzv3tYnAUJmgJU=
+			C65y8MiYXdeVtXfOfwbP8j31gw/Fc+yfR5Bs1Vyx+II=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/arrow_three.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cE6qWsOakPK0XX0j0UazHaZDu5U=
+			</data>
 			<key>hash2</key>
 			<data>
-			lzjjxOH5jCBRqQ/17WjXrzwj05iB7PHOG0ufhPI1FIU=
+			SUfu6tuCeuk1PZ9Xot3LsfOZsvTqDQCVSKne/LMrT8c=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/arrow_two.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1YSTvyXlMxmQRKtOxQmfODIAUHM=
+			</data>
 			<key>hash2</key>
 			<data>
-			XHIFdjNsIkN9YO45m/qTRl6Ty1umoRMbmEPSHqcZT1o=
+			EZJAkJM0X+1iQkgccSawm8LAc2ergY3/26Tu5pFR+Bs=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/bottom_black_gradient@2x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lrNHMPATJ/+DBGzgOQzzMCr0Jc4=
+			</data>
 			<key>hash2</key>
 			<data>
 			+tWVzXFxoE8xsBL2QqwaOtAU7YKKiZgz3QnfkqnppNA=
@@ -3880,13 +5536,21 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/bottom_semicircle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vdD1cj9iYdM60t5gqWqpxJK+p70=
+			</data>
 			<key>hash2</key>
 			<data>
-			9vY2+XxRXpdw6E872v37SiRNrzFNpTIy6vu1BA0Lg8c=
+			RNyWg1N/OprbzRAymr9ikQjOpU+bW+3sqSyyosKW4k0=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/endcard_skip_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gcgpOT09s3Z1vjCI/ct+Zh4v+UY=
+			</data>
 			<key>hash2</key>
 			<data>
 			QA4uAMroexSbphT+MXN97u44BF20Y8SGSLhdrbwMSYU=
@@ -3894,6 +5558,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/endcard_withdraw_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			V8Veirn4nm4p1gZK48QVXPecjN0=
+			</data>
 			<key>hash2</key>
 			<data>
 			UpyghhOcpaXJfBSgI15h3xYo1yAxeiJZZuBvBc5Glww=
@@ -3901,6 +5569,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/endcard_withdraw_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			M+Om3ajBloZ+qgb/1T+ZIq76WTk=
+			</data>
 			<key>hash2</key>
 			<data>
 			Y6FBypuBDBTndM6VGTSzBTfOjy7CtSBtAn2VaqQNBsA=
@@ -3908,6 +5580,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/guide_icon_SwipeIcon@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vRe0ByE88fMuE9471qUHzOz6+Hk=
+			</data>
 			<key>hash2</key>
 			<data>
 			gLNzqUeJAyzHMEqOdLfMc2aDMtMyYdvTdMv2kKrmqBo=
@@ -3915,6 +5591,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/guide_icon_Swipefinger@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			sq16Vxdu35xCB/XXX5lSrKTlxa0=
+			</data>
 			<key>hash2</key>
 			<data>
 			MyyH+gkRNBKwgRF6NRkEsWEJ8rXvRH4ogsMZblLQxu8=
@@ -3922,6 +5602,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/guide_icon_finger@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WZEXN4LqU14vQzFM/pu17vnpab4=
+			</data>
 			<key>hash2</key>
 			<data>
 			oWqge0WvuDP6HaDlBICIoOWhbnJ1z2eaxzCkYjj2NH4=
@@ -3929,13 +5613,21 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/guide_icon_slider@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KMOwH4pHSs3JIBY/Q1i9yFb8rfQ=
+			</data>
 			<key>hash2</key>
 			<data>
-			0u3ikT69ksEcydkwFgJ52OuxZ8xZKUBeZIubn/Z02k4=
+			ldm0cUugx+mxzf595eTDRuSZ3ZfIkgaGeuXJQbmwbF0=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			px2YZQO5jHMRD54AQhcSw5ItKRY=
+			</data>
 			<key>hash2</key>
 			<data>
 			25Z1sZ2wjG/nHCogQTo85UoXPu4oMaTFL1d6iA+xHTg=
@@ -3943,6 +5635,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_loading.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EgXOZutUepbG3u/raq52gX8uZr4=
+			</data>
 			<key>hash2</key>
 			<data>
 			vcOv6+UNVX8MXjd1pkjdZUxCy8Q6laOGN730xrnJXK0=
@@ -3950,6 +5646,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_refresh.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kwbQHSlo7gFhEgZGLwmup3xl9qk=
+			</data>
 			<key>hash2</key>
 			<data>
 			isSYYXF3GK/mHfWBtHQVxHnr13AmTc3tvaY4hx7eg7c=
@@ -3957,6 +5657,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_webview_close@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xY/KtPLbO7hRJVkgC6X4kM3Talk=
+			</data>
 			<key>hash2</key>
 			<data>
 			cLAT4mfE0M1Hn6letzVZZgKr+FKbNls57fjIkwCKf4M=
@@ -3964,6 +5668,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_webview_close_normal@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			MWOCTLVS5awwSCaW7gKLFTEg3Rg=
+			</data>
 			<key>hash2</key>
 			<data>
 			7DTxamxuHH4HrxeBjnQPrxg4YaUIvy6ew7k9pY6O+eA=
@@ -3971,6 +5679,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_webview_goback@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Scn2OkZ7gik0yB9HO1PVwtuixlA=
+			</data>
 			<key>hash2</key>
 			<data>
 			5hcwUQyMVI69DVjP8Kf+6lSxf9puhiO54/H1Ta6MU3c=
@@ -3978,6 +5690,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/icon_webview_goback_normal@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UZ9T2e4kStgMo3Q1USRVCbpfKKA=
+			</data>
 			<key>hash2</key>
 			<data>
 			j2vKdP3n4yUHUb2evqgvJAzDLeCyboOvI9Ymy6hsgX8=
@@ -3985,6 +5701,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/invalid_close_icon@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			iJPNxaCqekyMA651LB9vDLuEZF0=
+			</data>
 			<key>hash2</key>
 			<data>
 			JbBHAuaKx3KBOw3qsqMwOAg/Mf96VuNDxZXMCRoSxgc=
@@ -3992,6 +5712,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/native_splash_semi_star@3x .png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Yl4JWS+PWTvQnjVKMDqc7fWWl6Q=
+			</data>
 			<key>hash2</key>
 			<data>
 			pvhLcuF4AFUCOHaPZxkM5gt+yIWL0BLovnhWfnpFkg8=
@@ -3999,6 +5723,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/native_splash_share_tips@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			3sPGgefEk8tTTARFGDdAoeP9mZY=
+			</data>
 			<key>hash2</key>
 			<data>
 			K2iixEAVkzxNEz4fCbUW3SrgrGXzL/00FtmwHGQrTs4=
@@ -4006,6 +5734,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/native_splash_share_tips_arrows@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5ncnIs9tJCTA41gRhhTTiIAm41E=
+			</data>
 			<key>hash2</key>
 			<data>
 			EswcRQZ613txkcgYh8WK/vLSwjL2QOy+n4EbyhY9MF4=
@@ -4013,6 +5745,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/native_splash_star_off@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ON9QiHAlb3K9iXdpJovf8PRFSv8=
+			</data>
 			<key>hash2</key>
 			<data>
 			DOeHO8xJ9633sjESbdhqM8NrzqvYFwXhL2Mv5OhdRoU=
@@ -4020,6 +5756,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/native_splash_star_on@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9KhMDYRFNiHVgtl7xVu5t3Hkx04=
+			</data>
 			<key>hash2</key>
 			<data>
 			IArWtaYeQ/Uz314JM+Nl7qTpDDnQRvpLVqF+RESl3dI=
@@ -4027,13 +5767,21 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_bottom_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Liyv4tJNcFBKgdx8BzWRj3VuOo0=
+			</data>
 			<key>hash2</key>
 			<data>
-			eDlsJPzNS6CILzRnPfmww74kcKBKfFtV//fDWSjb+48=
+			NTCi/4QJTeUvYsTanfBtk9QGAn3ZmM3q/EbMqFIhs+M=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_cn_open.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XqYcxe+uHgBpKgY3ffYtGZCkd7Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			cEJFS9QJuaYu5Qsi383cbSMxULTtrJwzCFTqrLSGVCU=
@@ -4041,13 +5789,21 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_detail_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			aTSJC2AF0N5mm/q839bsn7jgYx4=
+			</data>
 			<key>hash2</key>
 			<data>
-			2C9gFmIoC/Z6vgB5n0ew97Cky7yu0D60ngCLx+xHKik=
+			F/KXxcn7rcaND8J3fPmDvoIsuX8g6B6NKhNFdwu719g=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_detail_next.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			V74f6ExHxgBCYZw367nfThsQl+o=
+			</data>
 			<key>hash2</key>
 			<data>
 			KD3/u7S5xkSn2bvuilGIN4io0vvrDBCIuLhptYm9bmk=
@@ -4055,6 +5811,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_en_open.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZTwYzPychyHepvRT/kSKjyyojCE=
+			</data>
 			<key>hash2</key>
 			<data>
 			DYF4nBPsSl+95KH+uarwDUHX9yAobHFJYrxfhPq/gdo=
@@ -4062,6 +5822,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_img1.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DydUz9PJfpL8/lDDO8f7V6rV7xc=
+			</data>
 			<key>hash2</key>
 			<data>
 			TaTbzjolfOaX1jF3NMFIBGMR3Actjj91+qBdXvk3g24=
@@ -4069,6 +5833,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_img2.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bgJtJbgR+h6R3VetpIVOxYX76w0=
+			</data>
 			<key>hash2</key>
 			<data>
 			+sutRyBER0iFe3XdISAVpU1+Ib1FqAGigRlJNvcriXg=
@@ -4076,6 +5844,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_img3.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KQNMF0/LqrO3n6YReEj1v7QHzeM=
+			</data>
 			<key>hash2</key>
 			<data>
 			dBsE24T6UU+CQ7Q9afyVuLh4V3ArB91WYkx9UIDRdVY=
@@ -4083,6 +5855,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_img5.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XbUYnou9uc5F26zlSLIh+PmwWIo=
+			</data>
 			<key>hash2</key>
 			<data>
 			IR3LSwiEVglrfccwxzZsTr9L3BKDrRtQmRJROY9gmO0=
@@ -4090,6 +5866,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_redPacket_img6.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hmga8HY8WIlCt10HnCxRpm7gR6w=
+			</data>
 			<key>hash2</key>
 			<data>
 			Tos4pU1Y9lPm0+1Kn9sFDRW5nJuMVoK9q2HrtsGRFgg=
@@ -4097,6 +5877,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_reward_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xytMmt3h8swt3WDr2Bx3GaFZ228=
+			</data>
 			<key>hash2</key>
 			<data>
 			1YNJxtcvqMbt5QJl6B5+z6cYSrpwmdqOmpT9qlEeBXA=
@@ -4104,27 +5888,43 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_rock_image.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			i283zmy+nxv235zymCfbU03C2dc=
+			</data>
 			<key>hash2</key>
 			<data>
-			GKxwMmv2MfldKKUaZISO8BMTqXVxfbg+RH/jNtDRTTQ=
+			LI3VhHLWAuQpWGhn58+QJ+ve1PHobbxMx16iCPn0Ca8=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_rv_reward_gift@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			byUV84sV/5IxjyuTPRUgQ9H3crg=
+			</data>
 			<key>hash2</key>
 			<data>
-			zFMXKjArRgyb1tegRN7Q6hMeMMzffywwsCWn+5XtKyc=
+			R/TUyLI0lYBF/Sf2u/PVaxaNQL7ieobk+s011uwX2mk=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_rv_rewarded@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			o+Y3oCQdDTfOuEPclm4ueg9boIY=
+			</data>
 			<key>hash2</key>
 			<data>
-			a2acly00wb1dlj1IoRg6IDNTelQkas3ulbn+aGgHPTo=
+			iSHC/dz6X5jhjQiSWCAAHIzr+sRuJ0wpYigFgBZTwF4=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_video_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			agorqn/CDB6q/od7oekSEEcPwAg=
+			</data>
 			<key>hash2</key>
 			<data>
 			pU8BL24em9yC/1YW8wRCh7tk+Y9VKuOeb5wu77sGSoU=
@@ -4132,6 +5932,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_video_pause@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hUZsN3aIg4VsqbVcl7hsbnFyC/4=
+			</data>
 			<key>hash2</key>
 			<data>
 			5nMO5N8HEcSreWDZIOXAIMI+dM58JabzO1FdNGt63Qw=
@@ -4139,6 +5943,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_video_playfail@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PF1xhj2bAJ+iwG6Kp4DqF7nQFvY=
+			</data>
 			<key>hash2</key>
 			<data>
 			yaDk9412S8wYGRWvgzXtI1chS4L74dkye0pbxlvDpTs=
@@ -4146,6 +5954,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_video_replay@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xhXOIFBPbEYARYuOkfHOp98X5QE=
+			</data>
 			<key>hash2</key>
 			<data>
 			rkXxCQW+Eubv47V0t851yKap444ZluQE/yQ9eWnKjfE=
@@ -4153,6 +5965,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_voice_muted.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			a9eZdyaN7I8iMUxFLWOXKvGf2Ek=
+			</data>
 			<key>hash2</key>
 			<data>
 			GDfZZNzlSdp2AnYCsILNgiYFzxy5QGg18ZX6eCC0zpY=
@@ -4160,6 +5976,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/offer_voice_unmuted.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yhFxwFzzGbq1dNQgR1VFNuq6C2k=
+			</data>
 			<key>hash2</key>
 			<data>
 			PEKZpZT7/tCMHXAoU6qNc22+eyoYfEKOdjbVk0TkREM=
@@ -4167,6 +5987,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/rv_webview_arrows@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			eUe8rgCN+zIzOYjwlq9G7pQSjqE=
+			</data>
 			<key>hash2</key>
 			<data>
 			+8y4HGUkHtEJY0WJ8jxqqe8M8B1jv3UDEPJ6hZvYO9c=
@@ -4174,13 +5998,21 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_arrow_direction@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Jlf1dg/mta3hjtl+64jLmnBn93Y=
+			</data>
 			<key>hash2</key>
 			<data>
-			Oa7bGzIqANBahGCeuLGsjwuZFNQpZbTeKQARFaQGD9M=
+			jXvcgi24ipEkYekVNMu6G+UYxW/mVTkbVgf59dYBrN8=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_bg_rectangle@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tGVIH5b6e8Y3t6qhyP7UXJ0k8UM=
+			</data>
 			<key>hash2</key>
 			<data>
 			5AbfBNNC0iFXTqbAVRAKKFmbwQ5s3bMvG6hcHJEHTOY=
@@ -4188,20 +6020,32 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_bwh_spread@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			wxF6nYQMxlVWhs5p32VSo5bAcDs=
+			</data>
 			<key>hash2</key>
 			<data>
-			R9XsjMY4n5n1ooXaO1RdDYPFM/4fcND+/yOpk/8mZAU=
+			Ih1G2xpr++fmlNQ1X51Y9Ym1anOK0KfOe9zeRJzp0jk=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_chop_close@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			qiXfv8F4McGrITGcZfnqhfIAqvE=
+			</data>
 			<key>hash2</key>
 			<data>
-			rq2Yj9OYvooTO1AGockcV18EPGVtfSPkystFXHFTOU0=
+			aXPB97cIXs0WmsMueDdWJtkEzu0If7p6USr6tT1rysc=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_chop_sword_cn@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5WumnnHwOfg4y5/aUMXgIDEE19I=
+			</data>
 			<key>hash2</key>
 			<data>
 			Yu3o0gkibmSAHNQMkhJI+QiUN7zEdBA39mAMVPzpSgc=
@@ -4209,6 +6053,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_chop_sword_us@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xIcPUap05aiUGbiIVPXxx6p9uO8=
+			</data>
 			<key>hash2</key>
 			<data>
 			lyrlzImbQaBtf5cKeRU/UDh5tOEdxQrkAFKVb8sJZV0=
@@ -4216,6 +6064,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_ctaMask.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			JJlmnxhojtOFAQe8nwxgDPJUgB8=
+			</data>
 			<key>hash2</key>
 			<data>
 			033nPkcAPCDjtttw0XupXPr64uKQpfnRb0GT70Pd+nU=
@@ -4223,34 +6075,54 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_hand_new@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			eUWGKpVEDUthJYtx7TCk48iPv7M=
+			</data>
 			<key>hash2</key>
 			<data>
-			w9cYjiGcPsDD3xtKOVS1VFNyLfjXhCKjno26RaJyNzU=
+			vFj6s8X5IKe29yLAVBDM3X9F/T6AXpm1b4yOk9V5ZUw=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_arrow@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			a2oiAnwkioHfrmcrfdI94YyAQOI=
+			</data>
 			<key>hash2</key>
 			<data>
-			1W0pdLzy8VtOaWnIlZVvI9bd2Oe/OYAe7nMMEG3w2XQ=
+			3H1kJihV/Osy0TTTwoASJtIMOiivTWfZo5eSWVwUZfU=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_arrow_up@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OiFHEbUw3qahJPzGHTGWdds5C3A=
+			</data>
 			<key>hash2</key>
 			<data>
-			JqNKGWO23oB7dKsmHHr9UENmswqynR8/jFniora8xxU=
+			+Lulg/U6tMxjulCQuNA8wxzFHbB9PexW+S/XyTFo8Zg=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_gesture@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ho+IbRYlTQroYhORgzaaUyZfBs8=
+			</data>
 			<key>hash2</key>
 			<data>
-			VTFXvdWFPu6SFlX/ivC2VzBCDZmgJ7bczvrOtVq+rYE=
+			gTVbLLlzU/Tg2TKaZxAtM1PaTsoAEur0H5KYwFVrrlE=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_redpackage_v2@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7Ppx/9KUy3Rw6Rze3O7/fEn67Lk=
+			</data>
 			<key>hash2</key>
 			<data>
 			Y9Ar3q/Jk79AarNMXU3LB5NENh3vA8QWboB17zaZZlU=
@@ -4258,27 +6130,43 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_icon@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bKaF4c0fRKuMrv0DtlwgEepXxhc=
+			</data>
 			<key>hash2</key>
 			<data>
-			C1x0iOpbk0y/6L1fi3p1s9/VVSG/l/eANSOI2L3AvJY=
+			LIC/OZJCJeyRq7P9gecn/hXwilawATRuiB0gLH8oyiQ=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_left_arrow@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			GImorJj6L1fNL3sU2vShx5KLi1w=
+			</data>
 			<key>hash2</key>
 			<data>
-			WwEtiGXFzCtNtABDvF0/d/jU0JCqZRTZ7VYO7n7oLS0=
+			Dld+8b3FsFUHulJzajVP3zalHqncT9v4opojgPT2H/4=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_interaction_twist_right_arrow@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1La7bG7OvGUyxvUYXOUL5slxSFw=
+			</data>
 			<key>hash2</key>
 			<data>
-			hw+3hwmx9LaOCWAZklwF620183M+6R/bCoyrb428DXQ=
+			DRpOiSUnwEMrmta61sWIHNd1FFd9+chYquD5oCDUh0k=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_loading_ctr@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			aE6+9OIoh07mcd9WluNKiR9V56I=
+			</data>
 			<key>hash2</key>
 			<data>
 			EN2U0dK96nCdRnmXeLcMu/ZeQAf30uIRWk21+qyhIcc=
@@ -4286,76 +6174,142 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_arrow@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			RsjpEhOkl1M+am/60YWXrg4s9+8=
+			</data>
 			<key>hash2</key>
 			<data>
-			vCKZUI54XyrPjsx6stkFto5kxHd+9kQjM1L6MJXSLGM=
+			J/CnniZKGPxhre4yaTDiKQjmjpgNSfOo3k5FxhQnLnI=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_outline@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HlFg0Quo0IQ+jLqjVFRdz9ZIxkM=
+			</data>
 			<key>hash2</key>
 			<data>
-			Dabhxq6KTY+fCp8UUyiKwmu/sZXpJgEDYwS4j+Xq+do=
+			FYr3Xx1MQ236WcFDLBYIqNabS2e0AbXLMAOLFt7XRLo=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_luckybag_spread@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			wadqbMR+9ku916bIZDbpZ0WQrls=
+			</data>
 			<key>hash2</key>
 			<data>
-			ZDcUHHcgW5+HGnt/JaTKgo2vOSF+tLupTFyQWqi9Wzg=
+			5WbExyMP64flC9Zqy+3ZwtxlFGIJeq7YCtEgtn6zku0=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_mt_logo@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bnA7I9vObhE1I2ngLHuySNAwhWo=
+			</data>
 			<key>hash2</key>
 			<data>
-			8wHTl7Wt2JsN6XaPtceKWSDd5CY7vuNY/3LEL8c9gog=
+			UIZrdhmeUF6Nq3GhAjMs47rKCviHWLFOtXYFpiVs/us=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_offer_adChosices_arrow@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LHSx7uVDHpHaGZIQ2efENsLElf0=
+			</data>
 			<key>hash2</key>
 			<data>
-			D4GO2JJdQVYdrdnlxgObRLoPHL6RDkfFiRmxEQZOGiE=
+			N0cfcc1qZGfr8yzWCIH9LIf8QEChLz8KAtTsytjwaeg=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_offer_com_pop_cancel@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CbP5iIPjwH3QVzUIPgYHymkQyMY=
+			</data>
 			<key>hash2</key>
 			<data>
-			OFyurOIOuxhGFq1kS6Y/vsCVCAzuj3hLCuWF5lYs5YM=
+			PDeu2aRy+hWkKIwAZt7SYwt+5/bAAFOWDmrMnODtEyE=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_offer_com_vector@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Fr76ifwJ++QeDRY63TbSlIrZUx0=
+			</data>
 			<key>hash2</key>
 			<data>
-			QP4zYXUVNrQJqwiPmjb1XAwOixxeDUN8t01XE18Bd54=
+			qCn4yZ/vWUoMTb+JlR7PvcuNlwYc5DGdTds3OeG7RrI=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_offer_logo_cn@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Q1ntE+RgWZGwe9Ug/MQ4B9k1aKs=
+			</data>
 			<key>hash2</key>
 			<data>
-			vSrnTxhx4EMh3JhnsxpHzAdaHiiZoGeGxcyNzr9gL3Y=
+			ySDaErNNNgQw4k6nYH58P3oUJu1v14xkEGC7w5rwE0g=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_offer_logo_us@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EU1hQDneQqUojZqvPQx8MXy+8Mg=
+			</data>
 			<key>hash2</key>
 			<data>
-			gZMR3gGe/kChSn/C8frTjdY+H3/OJNsh7jGWDzeYNmA=
+			Ue7oXz1pSMMJphcAhKmg8Bj6yoFW/0qI08hRXGlDgdw=
+			</data>
+		</dict>
+		<key>SmartdigimktSDK.bundle/sdm_shake_icon.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Lc/P1dBNLviF+Ji8sfThdCQhKg0=
+			</data>
+			<key>hash2</key>
+			<data>
+			Em9BOEy+J/uK5Vrn+8Zn82SUAv3ufQsocQ4vZNYgX8M=
+			</data>
+		</dict>
+		<key>SmartdigimktSDK.bundle/sdm_small_slide_icon.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			4Ud9coQlSmixTedprL2QkE5AhBY=
+			</data>
+			<key>hash2</key>
+			<data>
+			V8QKRyF2BvOS0WkwLHfOsq9mnVMlSvJaKa3SYnPc7xg=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_smartdigimkt_retry@3x.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Kgf/qjcoY78WMx8HmdXnKyvPzuQ=
+			</data>
 			<key>hash2</key>
 			<data>
-			5DmQwwzrK268OUGz39hRjbege5LChcaFXQtNRbgEg8w=
+			7dye2wvDryT/27PyvOqqdtOaZSpBoXMfpLm9ZixwWwI=
 			</data>
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_smartdigimkt_sdk_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			eEV7aKRKM1DH+Zia3VkGeEbMTYE=
+			</data>
 			<key>hash2</key>
 			<data>
 			n4ee7LF1jD/yefgejnro7TfH5Nkf+sYJUmMerYFwytw=
@@ -4363,13 +6317,32 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/sdm_subtract.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bpTZ+Ng5n9V1buU8eDnAUGfOn5o=
+			</data>
 			<key>hash2</key>
 			<data>
 			6FPzIZ1AY9/HBfeWIwxV+cgb5yU/hYzYS7B3dPT/JCA=
 			</data>
 		</dict>
+		<key>SmartdigimktSDK.bundle/sdm_twist_icon.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nlqfg/7cG6yFFCfKnhJwGryBnT8=
+			</data>
+			<key>hash2</key>
+			<data>
+			2Qb+mUhW2JzfFJOcSFtlSNGBM5FS23tJqeX43eGIIwg=
+			</data>
+		</dict>
 		<key>SmartdigimktSDK.bundle/splash_cta_btn_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Jd9wSWRfpedjHyPgMwrDUNF+m/M=
+			</data>
 			<key>hash2</key>
 			<data>
 			z7V04MEfGgtrseGlKVhaDoNc9x8XW2WB6G12Q9O7c/s=
@@ -4377,6 +6350,10 @@
 		</dict>
 		<key>SmartdigimktSDK.bundle/zh-Hans.lproj/SDMOfferFeedBackView.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VCXTPuvQEr0rGCTqeZ7B6nEMt6c=
+			</data>
 			<key>hash2</key>
 			<data>
 			CYlq9UU83sKBMZGNsTC4uTwWHyK8MfCGFkK0NGBrvI0=
@@ -4384,15 +6361,144 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>TikTokBusinessSDK.bundle/Info.plist</key>
+		<key>TKNAdSDK.bundle/ad.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hxnCwjKaZW7J2NMwbUFjuTiX5is=
+			</data>
 			<key>hash2</key>
 			<data>
-			1nwFvD9zGp4/zDyZ6iBTCTKs2jSLFYwK8fBurXayEbE=
+			BRd+WPekF8E/1XzhwapiMGE+9RRwWSFmGrQAuK+3Oas=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/ad_arrow.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			VYaGqu4P8m1GtXFmbFCDka+xkWo=
+			</data>
+			<key>hash2</key>
+			<data>
+			qL4mfxLaZC8GYeG5uigQIoNQuCIgCx+zo6fTnrD2Qnk=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/closed.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			7SFSjFrsl3tQYfiGm/Aw4yw6BQA=
+			</data>
+			<key>hash2</key>
+			<data>
+			KcGpWswRe0DZDGokIJypRmAPn7mO7nT+Dsbte/Tn6hI=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/lace.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			r1NmLR0m7M+BQCQsocgNem4h0Po=
+			</data>
+			<key>hash2</key>
+			<data>
+			XFPbOnM1V6hQ0yOKao/WBYJ2EZj1UuQ/tJunV60hpRs=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/marks.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			msXr1ijnFZrNDd2JrrYn0fDSTXY=
+			</data>
+			<key>hash2</key>
+			<data>
+			qtASHb4lXXUNNPzYFxItWJzo17SqA4cYqhnEF3hpdVM=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/mute.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			DqP8GyPOd5i9JujtWf4z2buWzyo=
+			</data>
+			<key>hash2</key>
+			<data>
+			PSP7aVEYh22FIL0iYKlTKl82/gDXdcWqVjcj5Iu11uA=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/play_start.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			fwPlb8K26x9Nbxg9owXIZog4LUI=
+			</data>
+			<key>hash2</key>
+			<data>
+			cwVHwChdIC9tY6fKB670Onwx2RHI3SdhJJU2PS2NIyc=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/reward.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			ECcJVnjQ25+J5neoslvGSbRbfCk=
+			</data>
+			<key>hash2</key>
+			<data>
+			PnO6A3RSk3tlKWhu2uNq1LHufRA9T3Tw/QG0uUyM6W8=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/tkn_icon_shark.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			9ENQo6qT7DNqp4xdO/QzQO4+lrE=
+			</data>
+			<key>hash2</key>
+			<data>
+			+do+bhvJ8wAaAOrqdYLfw8u1Q8jJImS8kIaSvhmm+Pw=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/tknf_logo.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			wc9VIU2BxWF9Z4F/u9wjVda/qqY=
+			</data>
+			<key>hash2</key>
+			<data>
+			QWfJWFfAB2F0eBJwTB4Lcyrbpoh6CSWB/puwRiomGTo=
+			</data>
+		</dict>
+		<key>TKNAdSDK.bundle/voice.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			OLZL9fT2Bg/ofBQnGtLqZL/Lf4g=
+			</data>
+			<key>hash2</key>
+			<data>
+			cwRZIZ0qFQful29yEx4Q4f1qXiM26tktcOpZmsn6T3Q=
+			</data>
+		</dict>
+		<key>TikTokBusinessSDK.bundle/Info.plist</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			veTWiLpzhMWduRXvwncKBYf8NDY=
+			</data>
+			<key>hash2</key>
+			<data>
+			i9RKVzY8WirITqZDsOA4xrMvD+CiLSeYsjRnjUMXKNY=
 			</data>
 		</dict>
 		<key>TikTokBusinessSDK.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			mTK8OTaETgRAx3w+SAynt3Z+ncw=
+			</data>
 			<key>hash2</key>
 			<data>
 			h5ztaf1/AS8qM+j6tlwi+JwB+KQEegXx5+aea9fQc/M=
@@ -4400,6 +6506,10 @@
 		</dict>
 		<key>UnifiedNativeAdView.nib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VnYjuLbNd5TXFFNWC6Ax8aAYNFg=
+			</data>
 			<key>hash2</key>
 			<data>
 			lt4PUG0rScJ/iVAkuGJT9x+5e4CxZurJj5dvKj05Ilo=
@@ -4407,13 +6517,21 @@
 		</dict>
 		<key>UnityAdsResources.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CEDDj3z58FDCd4XM6XwfLX/HJGk=
+			</data>
 			<key>hash2</key>
 			<data>
-			beJZXRjTUlEaI7pjDF7IoSHsA7u7tZxZu2rOTBx8ecc=
+			usnCIGLml3z4/hlpj65Pu7rD+L3sW7dWHhPBv6S56hM=
 			</data>
 		</dict>
 		<key>UnityAdsResources.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Vmr7Tv9rcKyDvK3D48LDE7Da57Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			f3FIPJmP/SZx3Vlg4pLmKnlyAbkHD2JKFo75koJnVG4=
@@ -4421,6 +6539,10 @@
 		</dict>
 		<key>UnityAdsResources.bundle/omid-session-client-v1.js</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7sp3Ar5eWE8CR1N+eYJLzLQ6YcQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			Te3Jr5e6bZwJTWB4sAfgAvADNUKj/J9l6nJyJYjRWdw=
@@ -4428,20 +6550,54 @@
 		</dict>
 		<key>UnityAdsResources.bundle/omsdk-v1.js</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6+hfCdXnixKm+657WUiXeprAN1c=
+			</data>
 			<key>hash2</key>
 			<data>
 			wdHo+ZxIr5eFSs8kgj8Q2jorPZzSti3/PJO59hk3RRw=
 			</data>
 		</dict>
-		<key>UserMessagingPlatformResources.bundle/Info.plist</key>
+		<key>UnityCoherenceLib.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			qsAlKC22lHvc0TTN2udH84SWldI=
+			</data>
 			<key>hash2</key>
 			<data>
-			zzPLxrI3X3l48VnuogNy2QB9NskOasSCYGxve65Rouk=
+			9OJQ6StGUT6cQ+QLpnhFP/1zZHjabpcUiUXJEG5Sc7M=
+			</data>
+		</dict>
+		<key>UnityCoherenceLib.bundle/PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			3XmCbc8TeadtfcWUSPBTDNIzVLk=
+			</data>
+			<key>hash2</key>
+			<data>
+			PU2fPHOLgJl9n3yd4PQcpUM6lQQ8ezoZ8/rwljr20rc=
+			</data>
+		</dict>
+		<key>UserMessagingPlatformResources.bundle/Info.plist</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			s0ODx8sMxCKkSdzfoXK+Jz4FgyI=
+			</data>
+			<key>hash2</key>
+			<data>
+			vpFJ9U+H8qzQp2Q2cNzg6ADwRcx6b3QHRSGebwyQcNA=
 			</data>
 		</dict>
 		<key>UserMessagingPlatformResources.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			k9OFlDPBRWfteJ+bfG12WAoBuls=
+			</data>
 			<key>hash2</key>
 			<data>
 			RbetuZ/NLZYqHIAPv8wTJbV6f6QWX0FhgjI7tf/pyQA=
@@ -4449,13 +6605,21 @@
 		</dict>
 		<key>VungleAds.bundle/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+bdLhrCNr3FRj8UQl0ul5niL5nM=
+			</data>
 			<key>hash2</key>
 			<data>
-			AHC3SEaE9UCmxq4aOcX8OI7sPaXIYYcThsHvTpFBeHo=
+			YW514mjOVcNwQupSZi12LOcogbsjwGzGOu2YZxE7dek=
 			</data>
 		</dict>
 		<key>VungleAds.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			COhxM0H7+Gp/ed2fy4Li+IZWHRQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			YAGiRWxwvRHypK5douHP5fWvYgPwyj/xXlq1RpJ1kAQ=
@@ -4463,6 +6627,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			FZ8cfJEsHp/pEytM2/jZoKe55U8=
+			</data>
 			<key>hash2</key>
 			<data>
 			8tZVrJn1mBGBmzVpO97LZYbEtjL8b2BaBz5Ikv38M2I=
@@ -4470,6 +6638,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/anim_black_arc.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9rbJVM/ZSCeF18V08GJRlkvSE6U=
+			</data>
 			<key>hash2</key>
 			<data>
 			/S1TcHpQTu4MEpFUjMgC+pJPU/+H5DLdu08oCf32iBs=
@@ -4477,6 +6649,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/anim_progress.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			iJTgHzFmIXsaHz9W74CAHvGdhYw=
+			</data>
 			<key>hash2</key>
 			<data>
 			4dRvua/FlMs61Pbu07U1fPnhw9FsPeBakDGPdnCed1s=
@@ -4484,6 +6660,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/anim_shake.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			70/Yfefb577X+HWbgjxeCKNaOCI=
+			</data>
 			<key>hash2</key>
 			<data>
 			uww5QQ7n6PwRjE+B50v2doaCbo3ULWaCxTWhdsJDfz4=
@@ -4491,6 +6671,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/anim_slide.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ccLO2DLMq/D7ggIlI4NXKWdpArU=
+			</data>
 			<key>hash2</key>
 			<data>
 			u9ZwaNdb/LXwMV+HvlowUVAW2OSTx6zOtAxcq37ZbvU=
@@ -4498,6 +6682,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_bg_red_ribbon_circle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vdStSjfcQ5rERVy9dqQ7xzuZao4=
+			</data>
 			<key>hash2</key>
 			<data>
 			z/+T2s4Vrz8FCN8Jv34TfddDGYXDw591gtDAIDucZ8o=
@@ -4505,6 +6693,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_bg_red_ribbon_rect.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			NfWJAhu0i3lGA1G7Dzol6VNRij4=
+			</data>
 			<key>hash2</key>
 			<data>
 			Kk3JBrSynks62MlGR4OokKRr7oJRSRI54NYs2FSek9A=
@@ -4512,6 +6704,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_dislike_complaints.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			x9ovWUf3x6RpRMMsh0Ug1FoibWY=
+			</data>
 			<key>hash2</key>
 			<data>
 			Ye0+U8MJXJDVnL0yt1zYAcx4UiJ5EgPmwLDJKIqpHrc=
@@ -4519,6 +6715,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_dislike_lowquality.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			T4lQBoMSirBsgLWxPDnqBuzMfHU=
+			</data>
 			<key>hash2</key>
 			<data>
 			haWwHTNoGVsYZ1WBgXMuvSH6gJOUWf/3lhl/VEB7jo0=
@@ -4526,6 +6726,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_dislike_repeat.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zhUQmR60HABLQL18nP6h/jtJ77Q=
+			</data>
 			<key>hash2</key>
 			<data>
 			JR08jmAAtPGIdbDTEq4Si1V1tmteHzvu8L7zKmeGoWU=
@@ -4533,6 +6737,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_dislike_unlike.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			e8/EpA6DGa/5Wt0c/og+tiEZP78=
+			</data>
 			<key>hash2</key>
 			<data>
 			meMtgMDWlOysJpet3BuVDtWNqD6DwRvZqlaG2GUzhx4=
@@ -4540,6 +6748,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_feed_magnetic_sticker_middle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hFn9vy1qKbaXc97/6S7meWR2cyI=
+			</data>
 			<key>hash2</key>
 			<data>
 			4JW2ib9Wx9iB4bBy4nIqPW5ZGvk6cioHA3S3H6THzW0=
@@ -4547,6 +6759,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_feed_magnetic_sticker_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			IL233e8Ut5dBIQTPmuKPkqdDnEo=
+			</data>
 			<key>hash2</key>
 			<data>
 			+p5TrH2WLCxDYV6kx/1OyV8kSbfL5g6hJG6DUY3sTys=
@@ -4554,6 +6770,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_int_envel_slide.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			D+edaaiJsG6HBugC7jWo0LOEm34=
+			</data>
 			<key>hash2</key>
 			<data>
 			lIQi+O3cxDfkMm7HAfIXrwwhzYzr1tQqmuFCerUvRVg=
@@ -4561,6 +6781,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_interstitial_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/xgCuvbur2svy8n7cuPX0s7IDdw=
+			</data>
 			<key>hash2</key>
 			<data>
 			b+nR63y7G0CWHEyaYQjBO43EIbeXWDwKXpb2bQvLNLs=
@@ -4568,6 +6792,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_interstitial_volume_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			qfwxFeABFGA2fO9fciYzlEYNsGM=
+			</data>
 			<key>hash2</key>
 			<data>
 			viucDUXCTEqCvzM66GmBQ1Bak9st68NA8+0Fp2oZkd0=
@@ -4575,6 +6803,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_interstitial_volume_open.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xcR+1td5HpMEWNnWLJADRhBHz6Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			8m8R9DP1+if93aJJPxsgEmqEIHbqz1TBSoci1LXpfoU=
@@ -4582,6 +6814,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kFeedsVideoPlayerFullscreenImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			d/wfoR/GiK6T012p9O8zPoXeheQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			XCCJNgYHTYKv0RBsPYW3KUf3w9nV56pxXqn3MHCyEzw=
@@ -4589,6 +6825,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kNavExpandCloseButtonImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/y1ZUBBz/zRvimq1nexwnvGupjg=
+			</data>
 			<key>hash2</key>
 			<data>
 			HoTk49fwTAdf2RDcnSwgguKhmHJ7O7TSQqhWyweeqFk=
@@ -4596,6 +6836,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kVideoBackImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			O9eeTee6BY4mLiZ2lp6HGLGHHTU=
+			</data>
 			<key>hash2</key>
 			<data>
 			9uRfTdXUR9PG8+ycT3X+bzbkKvVOcFL0wvc2W2v9fJg=
@@ -4603,6 +6847,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kVideoNewPlayImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			LYAp00ye5KNaRmo7PUGQSiuvkis=
+			</data>
 			<key>hash2</key>
 			<data>
 			523sn7x574/KhsvgLArjGoXyniubfyEuu9OS2DOBAYc=
@@ -4610,6 +6858,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kVideoPauseImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xLks939r3o7rtcWqgCUOQ9KKAww=
+			</data>
 			<key>hash2</key>
 			<data>
 			epY1fOTrM+mvQksx1ikYU+wMRTHUga1kqMoMY45nY5Y=
@@ -4617,6 +6869,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kVideoPlayImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lEBIT7rQ1Qs8aZszxSVCrVKc+xk=
+			</data>
 			<key>hash2</key>
 			<data>
 			gFxkeYIEzBgUZk1TDEEU+wPLtVQ5INkXS+Fcj9n5tY0=
@@ -4624,6 +6880,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_kVideoSliderImageString.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xwlrkWu1G6jcYAg4PzOcmMmKCBg=
+			</data>
 			<key>hash2</key>
 			<data>
 			DeUsCBn96iKicCFo/RTGqb5f/kTrbeAD6oFtoWae8iM=
@@ -4631,6 +6891,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_lp_back.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			n4p51SRQLH2i2ndhvzP1NG3ijF4=
+			</data>
 			<key>hash2</key>
 			<data>
 			IeYTTesdr8PlRHEZqTvzLJsYnD14rTCsP5LfyTK8Vqw=
@@ -4638,6 +6902,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_lp_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gmtu+QHLr5s2CfQXoEM0TK3amIQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			N4S6cD5hvG7vtIPt24tvJRWr6IF/QEAPdootlcMmmsI=
@@ -4645,6 +6913,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_lp_more.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BQ4Va7fkUcYHIpHHSWuKKhsBnPA=
+			</data>
 			<key>hash2</key>
 			<data>
 			49Fbt0vl5V4PDamHEB9yaGr4UY81fn9EkTinL6aGnAE=
@@ -4652,6 +6924,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_act_back_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			X9ZWL4vJI/zHzquB3ohI+G22R08=
+			</data>
 			<key>hash2</key>
 			<data>
 			udEOMAQcPc2aA9arCyz6yBhFH1bJ2LO/oZMwe6SMvps=
@@ -4659,6 +6935,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_act_front_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Ts7MN7+19qjYWrsNJEA7gXjJkDY=
+			</data>
 			<key>hash2</key>
 			<data>
 			1fXoz5E/Zlt2vi2aWnBBjEzvgthAG2XYC8SLGgoASD8=
@@ -4666,6 +6946,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_adIcon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7AvdrUXb8RFeQh153p1SKvLTqjQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			bq1hH4eK6yxwUx/j8H91C/I1eJIiInsyNHROV2M+nss=
@@ -4673,6 +6957,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_ad_33_3_left_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YxbznfHkmdjILcQCsBffBkyIhlk=
+			</data>
 			<key>hash2</key>
 			<data>
 			nEmMAPJngn2xPV6cCu2mCGG0K1cfMscJPLmmCIwc8QY=
@@ -4680,6 +6968,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_ad_33_3_right_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ojlp46V+2F7mpGXycuSIpe7LoOo=
+			</data>
 			<key>hash2</key>
 			<data>
 			ItLsLPE/v8D/MoInaaakh15EGIYY9O6TTxEZjJ+zaA8=
@@ -4687,6 +6979,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_ad_bookmard_line.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			1QmNoK5fdYosHPvM3Piy9GWBq/A=
+			</data>
 			<key>hash2</key>
 			<data>
 			UU5y06IerwKZiIbiSlUvlKyzeRO2Gfq/4XQB/MzDcHA=
@@ -4694,6 +6990,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_ad_bqtlogo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vCdOP68Gf6xVdSCkt/3HWeyg5AY=
+			</data>
 			<key>hash2</key>
 			<data>
 			v6pukoxV1vKrtUQ6/OPysgYz3aMkTaPLfYY+lfC7elM=
@@ -4701,6 +7001,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_adlogo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			w2miWc1GuMScxu4cX/Pkk/w6yhA=
+			</data>
 			<key>hash2</key>
 			<data>
 			LFmom5O8vZV4wn2ckxMjNEBkhDEIcy+BYUzbFdO+29Q=
@@ -4708,6 +7012,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_bd_ad_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uWY8TjxKve3It3NR3NWGrh8hgj8=
+			</data>
 			<key>hash2</key>
 			<data>
 			YUSkAX33MlL5bzyW5+OqMGN3bcKLYq0UhxLGVD94WWw=
@@ -4715,6 +7023,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_bg_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			x2gBolEi3tyibxuq4tmXk9X4HyU=
+			</data>
 			<key>hash2</key>
 			<data>
 			YV5i7Qvzl3/PAW/5K4ufscxPXC9Io6G9eSaAekRfreE=
@@ -4722,6 +7034,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_black_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tTZ+L7+Z7IXS0azAqR8uq0CFpb4=
+			</data>
 			<key>hash2</key>
 			<data>
 			Dl8qgryjrfn4HvNnaBzzpk60qiDp0a5qoySE5g//24E=
@@ -4729,6 +7045,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_blur.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			q0ArUobuWdMrL/DIchM4+AiRA3I=
+			</data>
 			<key>hash2</key>
 			<data>
 			ewYj8+0+xbF8FcSv70OkKCa2iaFFxvOcKs1QuneDzxI=
@@ -4736,6 +7056,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_bqtad_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			07y9eF/Hdot+bxBMlvwPi3yBraA=
+			</data>
 			<key>hash2</key>
 			<data>
 			uMOocg+kWYbIUMbx/CuABc2RX0rsL6nUwVhjLeDTNGY=
@@ -4743,6 +7067,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_bxg_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			GRd5LQKei8FlowNsLbmHLQ9vdCU=
+			</data>
 			<key>hash2</key>
 			<data>
 			uVJ23LPMci3df72GOqYDpS7HmS/XyBr8Ue1byHqfumI=
@@ -4750,6 +7078,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_commends.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UhCWDxzN6xQA1u8uj5VwvSbbPiw=
+			</data>
 			<key>hash2</key>
 			<data>
 			mcuaI8QGhhKMSSDHNvtka+aBEUInqyPezPptobMQn/A=
@@ -4757,6 +7089,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_dislike.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			pDeMjA6q1rgSeMynZfHNo68DzLM=
+			</data>
 			<key>hash2</key>
 			<data>
 			+WqUTRcP0jacxgQv+93orP93hNeqbDc+mkizcKU3whg=
@@ -4764,13 +7100,21 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_gift_notice_bar_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			aE/EqqYGFkXKB95IpSnWXLlyZcw=
+			</data>
 			<key>hash2</key>
 			<data>
-			tMNvA0gy40fGFz293ceRa0dzWClnrO2rt+RAVqAgN0o=
+			r6Q8VoJoF98xwxJMQcOa2GPuzyotCgSQPbz32TRELIw=
 			</data>
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_replay.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			G9jzEfQEXHEjPIbED5CtQUuyItc=
+			</data>
 			<key>hash2</key>
 			<data>
 			pR3O4ZKBqMuwz0EIiaTJG1v9T+gALtHRBmYrblrd3G8=
@@ -4778,6 +7122,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			5aU9RobG3nuLIvzjyr3+hKHi/e0=
+			</data>
 			<key>hash2</key>
 			<data>
 			AzKu5rjXPvZqwjQeIqJhQu8m84Bvjf+p81H9atVDSd0=
@@ -4785,6 +7133,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_tpl_discount_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xW0QYgRXYrZwzQRu9Hc9cwr+da0=
+			</data>
 			<key>hash2</key>
 			<data>
 			tu5g1y6RIw3DQe+fYcbuIglsNCjyTGVN/uXv4lbHlEg=
@@ -4792,6 +7144,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_transparent_adlogo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VROBeOmpPCQ+47xXTHpyakVIPmo=
+			</data>
 			<key>hash2</key>
 			<data>
 			KGjwhUClKf5abX+gS4Aqqhn4iUkii+4dVeqA/GBdQF8=
@@ -4799,6 +7155,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_volume_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			duNvTqdmZRTOW3rmLKCZxjUrBGA=
+			</data>
 			<key>hash2</key>
 			<data>
 			tgbIkWFCpMwZEVh8EQQ8vdsxDgQoIlrhmilB058XFx0=
@@ -4806,6 +7166,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_volume_open.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			v6XOJMTlBikcbUo7XKFYKXo1YK4=
+			</data>
 			<key>hash2</key>
 			<data>
 			eURJqVaHNQTlqe29M/9QIeXqsSydUGgUYBTZFHQPCp0=
@@ -4813,6 +7177,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_mob_white_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			q7NaleKW7LHTCsqJ3a6DEMWWvT8=
+			</data>
 			<key>hash2</key>
 			<data>
 			p/HIYLyY5qvVA3P0aVT8AL5YTo4FZdTfyxUTRAGaVW0=
@@ -4820,6 +7188,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_native_video_lpBack_black.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9tR5BMW7vqKmbwGiWaJkGqegj64=
+			</data>
 			<key>hash2</key>
 			<data>
 			tLSQEkoWVmvbfomNxNHkPlJqsTxBWQ2tq/pcFrTZrWc=
@@ -4827,6 +7199,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_native_video_lpBack_fill_black.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dXqDD0aUS1zFRbsYk4gIZlnLwQw=
+			</data>
 			<key>hash2</key>
 			<data>
 			B9PVZDFmZygN7+YKrzciXZM8Jv0X18kbNknRfHrQeEc=
@@ -4834,6 +7210,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_native_video_lpBack_fill_white.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			IzWqsZy1GAVVRXh7WSpMICHVCVA=
+			</data>
 			<key>hash2</key>
 			<data>
 			hoCY6fpxW9glf8SmqCoWSx1YMdZtbquzdzeNoKFQRnk=
@@ -4841,6 +7221,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_native_video_lpBack_white.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			TACfl1Er/TAUGdjW+HCqwqsPs4Q=
+			</data>
 			<key>hash2</key>
 			<data>
 			LrFiMLTO+fP8WF23fqRxB/iwMMUXl7a6rnMGUm21HC8=
@@ -4848,6 +7232,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_answer_error.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			SZ3Pq5eqzJY8e5h/KtuhdDh3olg=
+			</data>
 			<key>hash2</key>
 			<data>
 			IR6tGI2cWdUhv1gJrSwKnxRjCzZgseSybROfzrlhy/w=
@@ -4855,6 +7243,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_answer_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			pWldij9RDEZz3JZfwfmflBvZihA=
+			</data>
 			<key>hash2</key>
 			<data>
 			IPz3rLjgRUMjBYtm3Zh1VpL8N+VkpKV0ukk0cdejSaA=
@@ -4862,6 +7254,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_full_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DqNP+gC/slD59zjHyD7IAJLxa4I=
+			</data>
 			<key>hash2</key>
 			<data>
 			i09inZhLSy3Mr4jZLwzFKX2FM+IlUrqHKJ6Zup1BucU=
@@ -4869,6 +7265,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_gift_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Tie/VGB+Mxm88mjsdkosMrQekdQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			bYmFnUeHnfyGUGcsjBeA4Fp2tpLq3FzV5T/Yd9EGPus=
@@ -4876,6 +7276,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_gift_ribbon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Lviu1kSgcKZcWsiJY4oozXMn5Bw=
+			</data>
 			<key>hash2</key>
 			<data>
 			mFMIB/O1kUv3g+l+/yT4HclcBhJMjdzCak5NA6Dtvsw=
@@ -4883,6 +7287,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_gray_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			po/jnqLGa8gNq2D5E/VtorLba68=
+			</data>
 			<key>hash2</key>
 			<data>
 			f7NE/1vUlvcyNER6rkl9kPmeZhp9cVx1rbLpiIKd/8g=
@@ -4890,6 +7298,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_half_star.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yVAAQkvta04YREjIUjZ68l/2j3Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			HvqCywB26mHe4Ab/MePIOFJmk3BgjiwMStUGdPtQ6hk=
@@ -4897,6 +7309,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_play_close.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CJxdbkqNmBD9RcFJviX4FIruF64=
+			</data>
 			<key>hash2</key>
 			<data>
 			vf0+gsFj3PRSG6/92bvxXTdbpLJixCAWkD98tRi5n80=
@@ -4904,6 +7320,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_play_dl.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kZ2YUZFtBNAy54Tx0osLsTibAvc=
+			</data>
 			<key>hash2</key>
 			<data>
 			1j/xbHGL3aDDaLxYi6aqby134sznRdfCDdE8HxACBeA=
@@ -4911,6 +7331,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_play_link.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DpRoYnTLpWU+3cXcqa6M8VaQcbI=
+			</data>
 			<key>hash2</key>
 			<data>
 			4ozQAKfdDhxoDhO+SsVef8tjLNQeSURFZ3B/5fpi4Ts=
@@ -4918,6 +7342,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_reward_play_lp.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9FHBw0H1bqM/AeG3+o9KkQfHN2g=
+			</data>
 			<key>hash2</key>
 			<data>
 			W5tM0nU6LBLa06vzYJhaQXvVd86AACphydTIDHZBSgM=
@@ -4925,6 +7353,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_smart_dislike.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			KSAeX7okCN3yOCXchOn6X1KjwUA=
+			</data>
 			<key>hash2</key>
 			<data>
 			E4tcSNL79qo0edBsri92jaCPuuaOXvQ3cik8jzE2G00=
@@ -4932,6 +7364,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_action_anim.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OLyEYqbyOLrSq27sQ7ZxBfgGY0Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			7qIk1/aQw3PTuNXTHYqeaihRhtovXtb02hXsh7+TXAM=
@@ -4939,6 +7375,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_action_circle.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			toOV8tX32PGcm5mkqqGpQLMMPS0=
+			</data>
 			<key>hash2</key>
 			<data>
 			5ztmJNWVy74Bm58p1rSyVk1CIVGHJAdAo9mzfja0SCM=
@@ -4946,6 +7386,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_action_finger.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			X0gLOsN/suDLx3/+IcZfkbRv5Z0=
+			</data>
 			<key>hash2</key>
 			<data>
 			KVRonSauKLtYKYO7Zd9B0WPPJZHFbxLQt3rHHinAVZg=
@@ -4953,6 +7397,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_card_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9aqsOSFJfShz0gn7OPM1JO6w32M=
+			</data>
 			<key>hash2</key>
 			<data>
 			1xHnKZpxFlT8cHysPjQrvzCaZxan0BEzCDAY8gqxnsY=
@@ -4960,6 +7408,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_coupon_back.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ueT8UtauSs0ECEX/fU4I3efNGME=
+			</data>
 			<key>hash2</key>
 			<data>
 			CsLZs50uUQqvMixJG1f2eh44O8YwVBob6sb3kvc7q/g=
@@ -4967,6 +7419,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_coupon_front.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ljwIxO0XB+Je6UZFK5E301FFoXk=
+			</data>
 			<key>hash2</key>
 			<data>
 			xawTuF6QFtaI7UtGxmd/HMrKpnth/rv3uSkpUFhOsDc=
@@ -4974,6 +7430,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_coupon_inner.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZCiU8J/Tdx+Z+rH4U8+OWi2CXkc=
+			</data>
 			<key>hash2</key>
 			<data>
 			JSUX9SqqSSpuz3yNH1wpa0B5DHuC5rshV8RwNhmKMiI=
@@ -4981,6 +7441,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_coupon_max.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			oDd5DxsC0giGBFy8/WTIy1Mr2zU=
+			</data>
 			<key>hash2</key>
 			<data>
 			hxReIYcnBckkP9/YqSzbovm/gsdxbw+OXHqh0bJRkok=
@@ -4988,6 +7452,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_coupon_yuan.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dxQUCDnjRxqATL928CRz9ltvdqo=
+			</data>
 			<key>hash2</key>
 			<data>
 			PfHjLc5nck6itUzgrsoSsFKXq+UQC/4CpV1dOA3Arms=
@@ -4995,6 +7463,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_def.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZQSPRfTq9SoMWcuWpDnp5SJG2FM=
+			</data>
 			<key>hash2</key>
 			<data>
 			/Ow+uBwo5LA5pt1egerO5SeqVlH6tUcPF153kP1cOKM=
@@ -5002,6 +7474,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_ani_coupon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			gHUX6uWzP3cE6u0b1Nt20Wxm+0g=
+			</data>
 			<key>hash2</key>
 			<data>
 			rDqcrOA6p96JO1kQpUQ7RrGv5lyOaLifos8Ms4fLilM=
@@ -5009,6 +7485,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_ani_left.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			H4YJUu2UkdJbA0mqJJMPKKuz1T4=
+			</data>
 			<key>hash2</key>
 			<data>
 			d025YyCoDf2rpnqlecnzxzvnDwARBtmLrll11YyLXf4=
@@ -5016,6 +7496,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_ani_right.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rLnGdW5KgO4BmxNx/iCBBdru71U=
+			</data>
 			<key>hash2</key>
 			<data>
 			9XsLznZZrPo1gszTziRzghH8xrDZk488GEEAlmrnp+8=
@@ -5023,6 +7507,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_ani_white.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			V/vP7zI78HFCuTt+4FCXBYkBhgo=
+			</data>
 			<key>hash2</key>
 			<data>
 			xtfzXtYQbrkc4KEz5/2afH+jUUCzkQNTpUSeeqVGj/o=
@@ -5030,6 +7518,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_coupon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ekRIvAL+D5taA3AfntQKZ9+z2fU=
+			</data>
 			<key>hash2</key>
 			<data>
 			lGlztc9nR7sg3zyJUA67WPqgitZoVLzMs6LsoczVAl8=
@@ -5037,6 +7529,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_coupon_bottom.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WX+3MzLOjIhmIbDY4SvURT2yAz0=
+			</data>
 			<key>hash2</key>
 			<data>
 			q8+tL7KUe4KqEYvz41Hb602DN0YsFn/H3DHhD1GWu10=
@@ -5044,6 +7540,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_dm_coupon_top.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cWkOePEabgdWWfKvm8I58wsMKLI=
+			</data>
 			<key>hash2</key>
 			<data>
 			qSyCIM00Gc52JNyfmUZp+RxlZxS/o0ldAbs8DAQ8L5c=
@@ -5051,6 +7551,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_e_commerce_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ui3YAOq/Tri+TP8tilCxRMRDWTE=
+			</data>
 			<key>hash2</key>
 			<data>
 			0MIC9H/6kc2Akinpe45LYtLx7N9oZYI9bpdHbIIRACo=
@@ -5058,6 +7562,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_e_commerce_maximum.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BRlArNbYx7wkgcC+EXvqq33od9k=
+			</data>
 			<key>hash2</key>
 			<data>
 			dY0/MtIYGMTjjMaEHTwxi9tI1MwS+n7p/n8P9+zKUU4=
@@ -5065,6 +7573,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_e_commerce_price.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			eUZUBDJp9Ejrr9nC+xTGWINWEww=
+			</data>
 			<key>hash2</key>
 			<data>
 			k/P11gzjvcT64kiHs+fJLgqjUu3gKm6X6CB8BjlnGyc=
@@ -5072,6 +7584,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_enter_guide_arrow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			AcXRZNO/0W/pvwdBeE2/vcMuK4I=
+			</data>
 			<key>hash2</key>
 			<data>
 			BPlvA/4xqyXu1lN6DlrB+USkP5LeCnAAnii0+ifLayQ=
@@ -5079,6 +7595,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_enter_guide_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			8Mq+tptNnVZW8vsgKGrSALKO5ic=
+			</data>
 			<key>hash2</key>
 			<data>
 			qrVB5/EWs30LULY8icJIW6AhzQjL1Rzo71cjseBM8WU=
@@ -5086,6 +7606,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_focus.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			aNFBuS7V4C9TpmN8cZxhvtWE8v8=
+			</data>
 			<key>hash2</key>
 			<data>
 			z7fZMwqtTOwrxy4J4edyjyI/QOW1b8Pagyfod/Xiw5g=
@@ -5093,6 +7617,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_gift_notice_bar.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			zoOMsCPZoxrdhp2kwI/A5lLZ64M=
+			</data>
 			<key>hash2</key>
 			<data>
 			1ibAnXlcM/1nCli2cgqcTAvdr2vdiFac9IggDkEN1is=
@@ -5100,6 +7628,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_market_bg.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			25CzVZsl9gHDKiZcKnx7X3EjRUU=
+			</data>
 			<key>hash2</key>
 			<data>
 			HkdGAI9JdhW3A8LBqM4RxwfypviavtxKPbUpUpSWe+E=
@@ -5107,6 +7639,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_market_main.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Yj0WV2L1Vjcg7n9fksSygGjCPmg=
+			</data>
 			<key>hash2</key>
 			<data>
 			Oi0/HgmTuB+nx6VGA8Xzt03SQYdfU7yvQs7D+ABfiP8=
@@ -5114,6 +7650,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_shake.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6Ik+/Og+Kg3hrhDeDvBCcTeDxqQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			wk2dz5K2UYkXj60en7AQwB8i8V/b8SlafvTtt3wo+K4=
@@ -5121,6 +7661,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_slide_arrow.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YcpR58x+8K73FdHbouvR3+Hp/jU=
+			</data>
 			<key>hash2</key>
 			<data>
 			l3JAejcQTbxmtlofG68Z8KL8ZbKptqIFupi8/iPH8iI=
@@ -5128,6 +7672,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_slide_dot.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			2hz3+vLPJ7WlvYWeJCI8v4frWU4=
+			</data>
 			<key>hash2</key>
 			<data>
 			D7q3WGs7wMnsXdsw0uhSMcmuLgmaJe7jkxbxJkaLnfQ=
@@ -5135,6 +7683,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_slide_gesture.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vztZysG9sDZuITMRkffV6NswLKE=
+			</data>
 			<key>hash2</key>
 			<data>
 			ql+8rZfZCTBvcvIz9nY0BGaOQzk78tdqGPXAI9qBZwk=
@@ -5142,6 +7694,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_small_red_heart.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			mfp+DysA6hbaNagNKyqCZMX04Dg=
+			</data>
 			<key>hash2</key>
 			<data>
 			f7HPpOoNCi7uJyIrPNUOHmkUJjURnkwSM8JACExF6C8=
@@ -5149,6 +7705,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_splash_twist.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			890/FLY1GHH8b8GZoFXAmE+Vz/8=
+			</data>
 			<key>hash2</key>
 			<data>
 			tjOyAtlscEXCaHuFJyojK5HkwlGL2N1nzhIhInCjaxU=
@@ -5156,6 +7716,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_video_deep_colour.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dCZV9M879kmFvzZ2w86YFWbMuI8=
+			</data>
 			<key>hash2</key>
 			<data>
 			NXLDBBfoRj0NLqYALI23nQ5Dwrv3v/ossm/Zxu3RCTs=
@@ -5163,6 +7727,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_video_default_icon.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bEsvxdqBJeUgqKmMUCVw2UdnT4M=
+			</data>
 			<key>hash2</key>
 			<data>
 			F6HCvR8Hku78T6miM+vSOgTCf6/ctxbdRlF8uJ1veeU=
@@ -5170,6 +7738,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/bd_video_light_colour.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			RkQqN+D8Q2jcIaGXtqaG2SdzFyA=
+			</data>
 			<key>hash2</key>
 			<data>
 			cAy8gW2QPgWKl2vRd1+fbiUZU9Qmnyf4bOAFEGX9qEo=
@@ -5177,6 +7749,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/splash_bg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			K1yIPc8ABhzmz7p9VPZNE2h5ql0=
+			</data>
 			<key>hash2</key>
 			<data>
 			9t3h272efztyJra4HItfqWYJ32jQXggaO+N/zrNB2rc=
@@ -5184,6 +7760,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/white_ad_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Qa017zwDrZIR2om6QrZCbW5CcLw=
+			</data>
 			<key>hash2</key>
 			<data>
 			tGDknGKIgslnhCoOEn+fhRlfRsq55a3MJgfPz2foo3Q=
@@ -5191,6 +7771,10 @@
 		</dict>
 		<key>baidumobadsdk.bundle/white_bqt_logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			yMhVUON/wEGuqKribz6o3u8xvnQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			EuxM62KtZD8xvkNr+7IA77zlyckUYqy+facc3Ca6tlc=
