@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "AdsPlus-Global"
-  spec.version      = '4.4.1'
+  spec.version      = '4.4.2'
   spec.summary      = "AdsPlus国外版本."
 
   # This description is used to generate tags and improve search results.
@@ -145,24 +145,23 @@ Pod::Spec.new do |spec|
   spec.dependency 'ADPADX', '1.0.0'
   spec.dependency 'AliyunLogProducer', '3.1.16'
   spec.dependency 'AliyunOSSiOS', '2.10.22'
-  spec.dependency 'AnyThinkiOS','6.5.84'
-  spec.dependency 'AnyThinkMediationAdxSmartdigimktCNAdapter','6.5.90.2.1'
-  spec.dependency 'AnyThinkMediationMintegralAdapter','8.1.6.2.0'
-    
-  #国外
-  spec.dependency 'AnyThinkMediationAdmobAdapter','13.7.0.2.0'
-  spec.dependency 'AnyThinkMediationInmobiAdapter','11.5.0.2.0'
-  spec.dependency 'AnyThinkMediationApplovinAdapter','13.6.4.2.0'
-  spec.dependency 'AnyThinkMediationVungleAdapter','7.7.8.2.0'
-  spec.dependency 'AnyThinkMediationUnityAdsAdapter','4.19.0.2.0'
-  spec.dependency 'AnyThinkMediationFacebookAdapter','6.21.1.2.1'
-  spec.dependency 'AnyThinkMediationIronSourceAdapter','9.6.1.0.2.0'
-  spec.dependency 'BigoADS','6.1.0'
-  spec.dependency 'GoogleMobileAdsMediationFacebook','6.21.1.1.1'
-  spec.dependency 'GoogleMobileAdsMediationVungle','7.7.8.0'
-  spec.dependency 'GoogleMobileAdsMediationPangle','7.8.5.8.2'
-  spec.dependency 'GoogleMobileAdsMediationMintegral','8.1.6.0'
-  spec.dependency 'GoogleMobileAdsMediationBigo','6.1.0.0'
+  spec.dependency 'TPNiOS', '6.5.47'
+  spec.dependency 'TPNMediationAdxSmartdigimktAdapter', '6.5.66.0'
+  spec.dependency 'TPNMediationGromoreAdapter', '7.6.0.4.0'
+  spec.dependency 'TPNMediationPangleAdapter', '8.1.0.6.0'
+  spec.dependency 'TPNMediationAdmobAdapter', '13.4.0.0'
+  spec.dependency 'TPNMediationApplovinAdapter', '13.6.0.0'
+  spec.dependency 'TPNMediationMintegralAdapter', '8.1.3.1'
+  spec.dependency 'TPNMediationYandexAdapter', '8.0.0.0'
+  spec.dependency 'TPNMediationVungleAdapter', '7.7.6.0'
+  spec.dependency 'TPNMediationFacebookAdapter', '6.21.1.6'
+  spec.dependency 'TPNMediationInmobiAdapter', '11.1.1.0'
+  spec.dependency 'TPNMediationBigoAdapter', '5.3.0.0'
+  spec.dependency 'GoogleMobileAdsMediationFacebook', '6.21.1.1.1'
+  spec.dependency 'GoogleMobileAdsMediationVungle', '7.7.6.0'
+  spec.dependency 'GoogleMobileAdsMediationPangle', '8.1.0.6.0'
+  spec.dependency 'GoogleMobileAdsMediationMintegral', '8.1.3.0'
+  spec.dependency 'GoogleMobileAdsMediationBigo', '5.3.0.0'
  
 
 end
