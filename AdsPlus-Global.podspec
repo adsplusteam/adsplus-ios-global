@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "AdsPlus-Global"
-  spec.version      = '4.4.2'
+  spec.version      = '4.4.3'
   spec.summary      = "AdsPlus国外版本."
 
   # This description is used to generate tags and improve search results.
@@ -142,8 +142,8 @@ Pod::Spec.new do |spec|
   spec.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
   spec.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
   spec.dependency 'ADPFoundation', '1.0.0'
-  spec.dependency 'ADPADX', '1.0.0'
-  spec.dependency 'AliyunLogProducer', '3.1.16'
+  spec.dependency 'ADPADX', '1.0.1'
+  spec.dependency 'ADPLogProducer', '1.0.0'
   spec.dependency 'AliyunOSSiOS', '2.10.22'
   spec.dependency 'TPNiOS', '6.5.47'
   spec.dependency 'TPNMediationAdxSmartdigimktAdapter', '6.5.66.0'

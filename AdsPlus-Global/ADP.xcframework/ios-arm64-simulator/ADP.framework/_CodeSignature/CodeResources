@@ -6,7 +6,7 @@
 	<dict>
 		<key>ADPADX.bundle/Info.plist</key>
 		<data>
-		ZECtRj5b1rh5lbKAHnxCQZcsdm0=
+		YlA7DAHIuTldb8swrjaVP3AABTU=
 		</data>
 		<key>ADPADX.bundle/adpadx_tap_hand.png</key>
 		<data>
@@ -1294,7 +1294,7 @@
 		</data>
 		<key>Headers/ADP.h</key>
 		<data>
-		D2vP85eoBWJJki7YEO3rI59Qgdw=
+		w5sVXwSo60N0VcR9rJwvJw7KOjg=
 		</data>
 		<key>Headers/ADPBannerView.h</key>
 		<data>
@@ -1514,7 +1514,7 @@
 		</data>
 		<key>Modules/ADP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NR5giYei6I8tEeEj5jajR3T4moU=
+		qe7X7k1dIta7S6ViqZt098lzHmE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1960,11 +1960,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ZECtRj5b1rh5lbKAHnxCQZcsdm0=
+			YlA7DAHIuTldb8swrjaVP3AABTU=
 			</data>
 			<key>hash2</key>
 			<data>
-			Pozwn5oA+R/tc/0SE4b85jjglbQ8zSNe/CeNOw/bum8=
+			pbdKV9L/BvLAXWxR7IhjzkEfD5TnYu8/SZZgzo3bbS0=
 			</data>
 		</dict>
 		<key>ADPADX.bundle/adpadx_tap_hand.png</key>
@@ -5126,11 +5126,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			D2vP85eoBWJJki7YEO3rI59Qgdw=
+			w5sVXwSo60N0VcR9rJwvJw7KOjg=
 			</data>
 			<key>hash2</key>
 			<data>
-			YXhSbfzx4pab5sarYbHdzrcl7pUMZR+V195vAe0M9Dk=
+			u4BoiHS9Q3A1B6I4iP9ExdJlqoIpA9hTKQJMe7NSrwY=
 			</data>
 		</dict>
 		<key>Headers/ADPBannerView.h</key>
@@ -5673,11 +5673,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NR5giYei6I8tEeEj5jajR3T4moU=
+			qe7X7k1dIta7S6ViqZt098lzHmE=
 			</data>
 			<key>hash2</key>
 			<data>
-			bSROLb3TGDQPM+VmWxZRfodVPE1dFhMH95K9zJP8gw8=
+			shDpfhVeAL0f1fIcIfKoyMn3FQh7Q9YwOKObKFKvm6w=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
